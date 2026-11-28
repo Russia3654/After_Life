@@ -10786,7 +10786,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3c8568ea7005c444391988f77b86ae59, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AfterLife.Systems.LevelSaver
-  level: {fileID: 11400000, guid: 829a5ff8bd8fb7a4e8f40ec8939e9f83, type: 2}
+  level: {fileID: 11400000, guid: 87216a0838102c1488c62fdfb25c489c, type: 2}
   dimensionManager: {fileID: 652393839}
   inventory: {fileID: 1086906680}
   playerRespawn: {fileID: 1872226642}
@@ -10868,7 +10868,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AfterLife.Systems.GameManager
   settings: {fileID: 11400000, guid: 984114f770df5df4398bb4630ada427f, type: 2}
-  currentLevel: {fileID: 11400000, guid: 829a5ff8bd8fb7a4e8f40ec8939e9f83, type: 2}
+  currentLevel: {fileID: 11400000, guid: 87216a0838102c1488c62fdfb25c489c, type: 2}
   fader: {fileID: 4957622105071404621}
   playerHealth: {fileID: 1872226641}
   healthPerLevel: 1
