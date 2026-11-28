@@ -15,9 +15,4 @@ MonoBehaviour:
   levelId: level_01
   displayName: Home Street
   sceneName: Level1
-  orbCount: 2
-  clues:
-  - requiredOrbs: 1
-    text: A lamp is still on. Someone is waiting up.
-  - requiredOrbs: 2
-    text: You left in a hurry. The door stayed unlocked.
+  orbCount: 4

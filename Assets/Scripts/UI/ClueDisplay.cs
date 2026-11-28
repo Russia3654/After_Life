@@ -1,23 +1,14 @@
 using System.Collections;
 using TMPro;
 using UnityEngine;
-using AfterLife.Data;
-using AfterLife.Systems;
+using AfterLife.Interactables;
 
 namespace AfterLife.UI
 {
-    /// <summary>Shows a clue line when the orb total unlocks one.</summary>
+    /// <summary>Shows the memory line of whatever was just collected, then fades it out.</summary>
     public class ClueDisplay : MonoBehaviour
     {
         [Header("Setup")]
-        [Tooltip("Holds the levels and their clues.")]
-        [SerializeField]
-        private GameSettings settings;
-
-        [Tooltip("The scene's orb counter.")]
-        [SerializeField]
-        private OrbCounter orbs;
-
         [Tooltip("Text that shows the line.")]
         [SerializeField]
         private TMP_Text label;
@@ -35,13 +26,13 @@ namespace AfterLife.UI
         [SerializeField, Min(0.01f)]
         private float fadeDuration = 1f;
 
-        /// <summary>Listens for orb pickups.</summary>
+        /// <summary>Starts listening for pickups.</summary>
         private void OnEnable()
         {
-            orbs.Gained += OnOrbGained;
+            Collectible.Collected += OnCollected;
         }
 
-        /// <summary>Starts with no text.</summary>
+        /// <summary>Starts hidden.</summary>
         private void Start()
         {
             group.alpha = 0f;
@@ -50,23 +41,23 @@ namespace AfterLife.UI
         /// <summary>Stops listening.</summary>
         private void OnDisable()
         {
-            orbs.Gained -= OnOrbGained;
+            Collectible.Collected -= OnCollected;
         }
 
-        /// <summary>Shows the clue for this total, if there is one.</summary>
-        /// <param name="total">The new orb total.</param>
-        private void OnOrbGained(int total)
+        /// <summary>Shows the item's line if it has one.</summary>
+        /// <param name="item">What was collected.</param>
+        private void OnCollected(Collectible item)
         {
-            if (!settings.TryGetClue(total, out string line))
+            if (string.IsNullOrWhiteSpace(item.Clue))
             {
                 return;
             }
 
             StopAllCoroutines();
-            StartCoroutine(Show(line));
+            StartCoroutine(Show(item.Clue));
         }
 
-        /// <summary>Displays the line, waits, then fades it out.</summary>
+        /// <summary>Displays a line, waits, then fades it out.</summary>
         /// <param name="line">The text to show.</param>
         private IEnumerator Show(string line)
         {

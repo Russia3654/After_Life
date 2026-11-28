@@ -24,6 +24,10 @@ namespace AfterLife.Interactables
         [SerializeField, Min(1)]
         private int healAmount = 1;
 
+        [Tooltip("Memory line shown when this is collected. Empty shows nothing.")]
+        [SerializeField, TextArea]
+        private string clue;
+
         [Tooltip("Layers that can pick this item up (the Player layer).")]
         [SerializeField]
         private LayerMask collectorLayers;
@@ -36,6 +40,9 @@ namespace AfterLife.Interactables
 
         /// <summary>The kind of item this is.</summary>
         public CollectibleType Type => type;
+
+        /// <summary>Memory line shown on collection.</summary>
+        public string Clue => clue;
 
         /// <summary>Makes sure the collider is a trigger so the player walks through it.</summary>
         private void Reset()
