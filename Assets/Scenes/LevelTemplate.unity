@@ -4560,7 +4560,7 @@ Transform:
   m_GameObject: {fileID: 340157582}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.75, z: 0}
+  m_LocalPosition: {x: 0, y: 2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4580,7 +4580,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AfterLife.Systems.ParallaxLayer
   cameraTransform: {fileID: 519420032}
   horizontalFollow: 0.65
-  verticalFollow: 0.85
+  verticalFollow: 0.5
 --- !u!212 &340157585
 SpriteRenderer:
   serializedVersion: 3
@@ -4870,7 +4870,7 @@ Transform:
   m_GameObject: {fileID: 457011894}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 30, y: -12, z: 0}
+  m_LocalPosition: {x: 30, y: -20, z: 0}
   m_LocalScale: {x: 110, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4974,7 +4974,7 @@ SpriteRenderer:
   m_SortingOrder: 8
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 35ef8be3bbcb9844ab7573be0804801b, type: 3}
-  m_Color: {r: 1, g: 0.74509805, b: 0.5882353, a: 0.23529412}
+  m_Color: {r: 1, g: 0.74509805, b: 0.5882353, a: 0.11764706}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -5117,7 +5117,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.333332, y: -1, z: -10}
+  m_LocalPosition: {x: -9.333332, y: -2, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5196,7 +5196,7 @@ Transform:
   m_GameObject: {fileID: 542465330}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.75, z: 0}
+  m_LocalPosition: {x: 0, y: 2.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5216,7 +5216,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AfterLife.Systems.ParallaxLayer
   cameraTransform: {fileID: 519420032}
   horizontalFollow: 0.85
-  verticalFollow: 0.95
+  verticalFollow: 0.6
 --- !u!212 &542465333
 SpriteRenderer:
   serializedVersion: 3
@@ -10065,7 +10065,7 @@ SpriteRenderer:
   m_SortingOrder: 8
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 35ef8be3bbcb9844ab7573be0804801b, type: 3}
-  m_Color: {r: 0.49803922, g: 0.81960785, b: 0.8509804, a: 0.23529412}
+  m_Color: {r: 0.49803922, g: 0.81960785, b: 0.8509804, a: 0.11764706}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -11522,7 +11522,7 @@ Transform:
   m_GameObject: {fileID: 1988871537}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.75, z: 0}
+  m_LocalPosition: {x: 0, y: 2.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11542,7 +11542,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AfterLife.Systems.ParallaxLayer
   cameraTransform: {fileID: 519420032}
   horizontalFollow: 0.85
-  verticalFollow: 0.95
+  verticalFollow: 0.6
 --- !u!212 &1988871540
 SpriteRenderer:
   serializedVersion: 3
@@ -11630,7 +11630,7 @@ Transform:
   m_GameObject: {fileID: 2083757195}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.75, z: 0}
+  m_LocalPosition: {x: 0, y: 2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11650,7 +11650,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AfterLife.Systems.ParallaxLayer
   cameraTransform: {fileID: 519420032}
   horizontalFollow: 0.65
-  verticalFollow: 0.85
+  verticalFollow: 0.5
 --- !u!212 &2083757198
 SpriteRenderer:
   serializedVersion: 3
@@ -11776,15 +11776,15 @@ CompositeCollider2D:
       - X: -200000000
         Y: 130000000
       - X: -200000000
-        Y: -70000000
+        Y: -150000000
       - X: 800000000
-        Y: -70000000
+        Y: -150000000
   m_CompositePaths:
     m_Paths:
-    - - {x: 79.99997, y: -7}
+    - - {x: 79.99997, y: -15}
       - {x: 79.99997, y: 13}
       - {x: -20, y: 12.99997}
-      - {x: -19.999971, y: -7}
+      - {x: -19.999971, y: -15}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -11850,7 +11850,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 1
   m_CompositeOrder: 0
-  m_Offset: {x: 30, y: 3}
+  m_Offset: {x: 30, y: -1}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -11860,7 +11860,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 100, y: 20}
+  m_Size: {x: 100, y: 28}
   m_EdgeRadius: 0
 --- !u!4 &2108498587
 Transform:
@@ -11885,6 +11885,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 79429055575263448, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+    - target: {fileID: 79429055575263448, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 493954348620723003, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
       propertyPath: m_Name
       value: HUDCanvas
@@ -11909,6 +11917,14 @@ PrefabInstance:
       propertyPath: health
       value: 
       objectReference: {fileID: 1872226641}
+    - target: {fileID: 1969336393811288787, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+    - target: {fileID: 1969336393811288787, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2370173833586312338, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
       propertyPath: keys
       value: 
@@ -11917,13 +11933,57 @@ PrefabInstance:
       propertyPath: orbs
       value: 
       objectReference: {fileID: 1086906682}
+    - target: {fileID: 5400982359288556077, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+    - target: {fileID: 5400982359288556077, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140032, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+    - target: {fileID: 5400982359288556077, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6137473745847351441, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
       propertyPath: orbs
       value: 
       objectReference: {fileID: 1086906682}
+    - target: {fileID: 6856684079319903367, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+    - target: {fileID: 6856684079319903367, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142803740703711527, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+    - target: {fileID: 7142803740703711527, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140032, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+    - target: {fileID: 7142803740703711527, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7296593090010098028, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+    - target: {fileID: 7296593090010098028, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140032, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
     - target: {fileID: 7296593090010098028, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
       propertyPath: m_HorizontalAlignment
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7296593090010098028, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8245462514734176645, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
       propertyPath: m_Pivot.x
@@ -12003,6 +12063,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8245462514734176645, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8749922447613703711, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+    - target: {fileID: 8749922447613703711, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140032, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+    - target: {fileID: 8749922447613703711, guid: 2b8e1c8e3756fbb40b3db1295848d126, type: 3}
+      propertyPath: m_hasFontAssetChanged
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -12101,6 +12173,18 @@ PrefabInstance:
     - target: {fileID: 2120201535427255311, guid: 6cd19587b08fa3c46873e47fa6951005, type: 3}
       propertyPath: m_Name
       value: FadeCanvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 2703979201060714259, guid: 6cd19587b08fa3c46873e47fa6951005, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+    - target: {fileID: 2703979201060714259, guid: 6cd19587b08fa3c46873e47fa6951005, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140032, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+    - target: {fileID: 2703979201060714259, guid: 6cd19587b08fa3c46873e47fa6951005, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
