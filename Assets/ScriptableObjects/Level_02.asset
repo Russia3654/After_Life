@@ -15,9 +15,4 @@ MonoBehaviour:
   levelId: level_02
   displayName: Corner Shop
   sceneName: Level2
-  orbCount: 2
-  clues:
-  - requiredOrbs: 3
-    text: A small present, still wrapped.
-  - requiredOrbs: 4
-    text: Two tickets. Only one was used.
+  orbCount: 4
