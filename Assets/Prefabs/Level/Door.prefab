@@ -154,7 +154,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AfterLife.Interactables.Door
   uniqueId: Door_01
-  openChannel: {fileID: 11400000, guid: 347383820e1d0514f8152161e79b1205, type: 2}
+  openChannel: {fileID: 0}
   closeChannel: {fileID: 0}
 --- !u!114 &6559699669017614737
 MonoBehaviour:

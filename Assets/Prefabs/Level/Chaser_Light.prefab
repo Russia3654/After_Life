@@ -230,6 +230,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AfterLife.Enemies.ChaserEnemy
   data: {fileID: 11400000, guid: 634edfc83225c504eb58144f225819c5, type: 2}
+  waterLayers:
+    serializedVersion: 2
+    m_Bits: 16
+  leapDistance: 3.6
   target: {fileID: 0}
   bodyCollider: {fileID: 1191771312452463364}
   visual: {fileID: 5203430671080618172}

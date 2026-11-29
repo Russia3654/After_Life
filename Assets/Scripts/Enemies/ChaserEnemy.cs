@@ -10,6 +10,16 @@ namespace AfterLife.Enemies
         private const float ProbeShrink = 0.8f;
         private const float GroundedMaxRiseSpeed = 0.01f;
         private const float StuckStepFraction = 0.25f;
+        private const float WaterWarningDistance = 0.2f;
+        private const float MinLeapTargetDistance = 2f;
+
+        [Header("Water")]
+        [Tooltip("Layers the enemy never walks into.")]
+        [SerializeField]
+        private LayerMask waterLayers;
+        [Tooltip("The enemy leaps only if it is dry this far ahead.")]
+        [SerializeField, Min(0f)]
+        private float leapDistance = 3.6f;
 
         [Header("Chase")]
         [Tooltip("The player to follow.")]
@@ -63,6 +73,13 @@ namespace AfterLife.Enemies
         {
             stuckTimer = 0f;
 
+            // Keep the same heading in the air, so a leap is never cut short over water.
+            if (!IsGrounded())
+            {
+                Walk(Data.MoveSpeed);
+                return;
+            }
+
             if (Mathf.Abs(toTarget.x) < StopDistance)
             {
                 Walk(0f);
@@ -70,12 +87,31 @@ namespace AfterLife.Enemies
             }
 
             direction = Mathf.Sign(toTarget.x);
-            Walk(Data.MoveSpeed);
+            bool isWaterAhead = IsWaterAt(WaterWarningDistance);
+            bool isLandingDry = !IsWaterAt(leapDistance);
+            bool isTargetFar = Mathf.Abs(toTarget.x) > MinLeapTargetDistance;
 
-            if (IsGrounded() && (IsBlocked() || toTarget.y > jumpHeightThreshold))
+            // Wait at the edge instead of leaping back and forth under a nearby target.
+            if (isWaterAhead && !(isLandingDry && isTargetFar))
+            {
+                Walk(0f);
+                return;
+            }
+
+            Walk(Data.MoveSpeed);
+            bool isReachableAbove = toTarget.y > jumpHeightThreshold && toTarget.y <= JumpHeight();
+
+            if (isLandingDry && (isWaterAhead || IsBlocked() || isReachableAbove))
             {
                 Jump();
             }
+        }
+
+        /// <summary>How high one jump reaches.</summary>
+        private float JumpHeight()
+        {
+            float gravity = -Physics2D.gravity.y * Body.gravityScale;
+            return Data.JumpVelocity * Data.JumpVelocity / (2f * gravity);
         }
 
         /// <summary>Walks in the current direction, turning around at deep drops and dead ends.</summary>
@@ -85,7 +121,7 @@ namespace AfterLife.Enemies
 
             if (IsGrounded())
             {
-                if (!HasGroundAhead())
+                if (!HasGroundAhead() || IsWaterAt(WaterWarningDistance))
                 {
                     TurnAround();
                 }
@@ -180,6 +216,18 @@ namespace AfterLife.Enemies
             direction = 1f;
             stuckTimer = 0f;
             lastX = transform.position.x;
+        }
+
+        /// <summary>True when there is water this far in front of the enemy's feet.</summary>
+        /// <param name="distance">How far beyond the leading edge to look.</param>
+        private bool IsWaterAt(float distance)
+        {
+            Bounds bounds = bodyCollider.bounds;
+            float x = FrontX(bounds) + direction * distance;
+            Vector2 center = new Vector2(x, bounds.min.y - maxDrop * 0.5f);
+            Vector2 size = new Vector2(ProbeThickness, maxDrop);
+
+            return Physics2D.OverlapBox(center, size, 0f, waterLayers) != null;
         }
     }
 }
