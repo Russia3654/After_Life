@@ -216,5 +216,7 @@ MonoBehaviour:
   data: {fileID: 11400000, guid: 4acc9b60b1ea63540b29e60e03e1a167, type: 2}
   target: {fileID: 0}
   sightPoint: {x: 22.5, y: -3}
-  stopX: 33
+  wallLayers:
+    serializedVersion: 2
+    m_Bits: 64
   searchSpeedMultiplier: 0.5
