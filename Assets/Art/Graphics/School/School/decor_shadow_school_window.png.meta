@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: f99fcac77882f04408aaa29c124d8a9e
+guid: 87cf48767a517d14383a70a136e9753d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8656667197484362719
-    second: decor_shadow_school_window_0
+      213: -411570719871657989
+    second: decor_shadow_school_window 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,7 +115,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: decor_shadow_school_window_0
+      name: decor_shadow_school_window 1_0
       rect:
         serializedVersion: 2
         x: 0
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1241b238c075dd780800000000000000
-      internalID: -8656667197484362719
+      spriteID: bf719126c9ec94af0800000000000000
+      internalID: -411570719871657989
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      decor_shadow_school_window_0: -8656667197484362719
+      decor_shadow_school_window 1_0: -411570719871657989
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
