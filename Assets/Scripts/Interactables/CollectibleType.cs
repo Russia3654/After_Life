@@ -5,6 +5,7 @@ namespace AfterLife.Interactables
     {
         Orb,
         Key,
-        Heart
+        Heart,
+        Ring
     }
 }

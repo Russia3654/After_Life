@@ -11,6 +11,13 @@ namespace AfterLife.Data
         [SerializeField, Min(1)]
         private int contactDamage = 1;
 
+                [Tooltip("Dying to this enemy uses up a try in a final run. Tick it for the Eater only.")]
+        [SerializeField]
+        private bool costsRunTry;
+
+        /// <summary>True if dying to this enemy uses up a try in a final run.</summary>
+        public bool CostsRunTry => costsRunTry;
+
         [Header("Movement")]
         [Tooltip("Units per second.")]
         [SerializeField, Min(0f)]

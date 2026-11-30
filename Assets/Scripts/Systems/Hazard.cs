@@ -14,6 +14,10 @@ namespace AfterLife.Systems
         [SerializeField, Min(1)]
         private int damage = 1;
 
+        [Tooltip("Soul-eaten lines when this kills in a final run. Empty uses the default lines.")]
+        [SerializeField, TextArea]
+        private string[] deathLines;
+
         /// <summary>Makes sure the collider is a trigger so objects can touch it.</summary>
         private void Reset()
         {
@@ -26,7 +30,7 @@ namespace AfterLife.Systems
         {
             if (other.TryGetComponent(out Health health))
             {
-                health.TakeDamage(damage);
+                health.TakeDamage(damage, deathLines: deathLines);
             }
         }
     }

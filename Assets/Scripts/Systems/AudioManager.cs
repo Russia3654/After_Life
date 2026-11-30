@@ -127,6 +127,7 @@ namespace AfterLife.Systems
         {
             switch (item.Type)
             {
+                case CollectibleType.Ring:
                 case CollectibleType.Orb:
                     Play(orbClip);
                     break;

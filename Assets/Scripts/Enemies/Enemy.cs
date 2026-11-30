@@ -71,7 +71,7 @@ namespace AfterLife.Enemies
         {
             if (other.TryGetComponent(out Health health))
             {
-                health.TakeDamage(data.ContactDamage);
+                health.TakeDamage(data.ContactDamage, !data.CostsRunTry);
             }
         }
 

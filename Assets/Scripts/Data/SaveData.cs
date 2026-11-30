@@ -20,6 +20,10 @@ namespace AfterLife.Data
         [SerializeField]
         private int carriedOrbs;
         [SerializeField]
+        private int usedTries;
+        [SerializeField]
+        private bool hasRing;
+        [SerializeField]
         private List<string> collectedIds = new List<string>();
         [SerializeField]
         private List<string> activatedIds = new List<string>();
@@ -39,6 +43,12 @@ namespace AfterLife.Data
 
         /// <summary>Orbs collected in earlier levels.</summary>
         public int CarriedOrbs { get => carriedOrbs; set => carriedOrbs = value; }
+
+        /// <summary>Retries already used in the final run.</summary>
+        public int UsedTries { get => usedTries; set => usedTries = value; }
+
+        /// <summary>True once the ring has been picked up.</summary>
+        public bool HasRing { get => hasRing; set => hasRing = value; }
 
         /// <summary>The dimension to restore.</summary>
         public Dimension Dimension { get => dimension; set => dimension = value; }

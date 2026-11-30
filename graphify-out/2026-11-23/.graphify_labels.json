@@ -1,7 +1,10 @@
 {
   "0": "The Other Side (Unity project \"After LIfe\")",
-  "1": "PlayerController.cs",
+  "1": "DimensionManager.cs",
   "2": "PlayerController",
   "3": ".Awake",
-  "4": ".Update"
+  "4": ".Update",
+  "5": "DimensionManager",
+  "6": "DimensionWorld",
+  "7": "DimensionOverlapCheck"
 }

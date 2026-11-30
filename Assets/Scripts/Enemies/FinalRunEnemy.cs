@@ -4,10 +4,13 @@ namespace AfterLife.Enemies
 {
     /// <summary>
     /// The Eater of the final run: it waits out of sight until the target passes a line,
-    /// then appears behind it and runs until it reaches the building that stops it.
+    /// appears behind it, runs to the building that stops it, then patrols in front of it.
     /// </summary>
     public class FinalRunEnemy : Enemy
     {
+        private const float Right = 1f;
+        private const float Left = -1f;
+
         [Header("Chase")]
         [Tooltip("Who to chase.")]
         [SerializeField]
@@ -29,8 +32,19 @@ namespace AfterLife.Enemies
         [SerializeField]
         private GameObject windowEater;
 
+        [Header("Patrol")]
+        [Tooltip("How far back from the wall it walks. Must be larger than the enemy's width.")]
+        [SerializeField, Min(0f)]
+        private float patrolDistance = 15f;
+
+        [Tooltip("Units per second while patrolling.")]
+        [SerializeField, Min(0f)]
+        private float patrolSpeed = 3f;
+
         private Collider2D bodyCollider;
         private bool isChasing;
+        private bool isPatrolling;
+        private float direction = Right;
 
         /// <summary>Caches the collider.</summary>
         protected override void Awake()
@@ -39,15 +53,17 @@ namespace AfterLife.Enemies
             bodyCollider = GetComponent<Collider2D>();
         }
 
-        /// <summary>Ends the chase and puts the enemy back out of sight.</summary>
+        /// <summary>Ends the chase and puts the enemy back out of sight, facing right.</summary>
         public override void ResetToStart()
         {
             base.ResetToStart();
             isChasing = false;
+            isPatrolling = false;
+            direction = Right;
             windowEater.SetActive(true);
         }
 
-        /// <summary>Waits for the target, then runs right until the building.</summary>
+        /// <summary>Waits for the target, then chases, then patrols.</summary>
         protected override void Move()
         {
             if (!isChasing)
@@ -60,12 +76,10 @@ namespace AfterLife.Enemies
                 return;
             }
 
-            if (bodyCollider.bounds.max.x >= stopPoint.position.x)
-            {
-                return;
-            }
+            TurnAtPatrolEnds();
 
-            float step = Data.MoveSpeed * Time.fixedDeltaTime;
+            float speed = isPatrolling ? patrolSpeed : Data.MoveSpeed;
+            float step = direction * speed * Time.fixedDeltaTime;
             Body.MovePosition(Body.position + Vector2.right * step);
         }
 
@@ -76,6 +90,33 @@ namespace AfterLife.Enemies
             Body.position = spawnPoint;
             transform.position = spawnPoint;
             windowEater.SetActive(false);
+        }
+
+        /// <summary>Turns back at the building wall, and again at the far end of the patrol.</summary>
+        private void TurnAtPatrolEnds()
+        {
+            Bounds bounds = bodyCollider.bounds;
+            float wallX = stopPoint.position.x;
+
+            if (direction > 0f && bounds.max.x >= wallX)
+            {
+                isPatrolling = true;
+                Face(Left);
+            }
+            else if (direction < 0f && bounds.min.x <= wallX - patrolDistance)
+            {
+                Face(Right);
+            }
+        }
+
+        /// <summary>Walks in the new direction and mirrors the sprite to match.</summary>
+        /// <param name="newDirection">1 for right, -1 for left.</param>
+        private void Face(float newDirection)
+        {
+            direction = newDirection;
+            Vector3 scale = transform.localScale;
+            scale.x = Mathf.Abs(scale.x) * newDirection;
+            transform.localScale = scale;
         }
     }
 }

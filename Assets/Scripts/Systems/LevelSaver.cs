@@ -32,6 +32,10 @@ namespace AfterLife.Systems
         [SerializeField]
         private Health playerHealth;
 
+        [Tooltip("Counts retries in a final run. Empty in levels without one.")]
+        [SerializeField]
+        private RunTries runTries;
+
         private bool isRestoring;
 
         /// <summary>Listens for reached checkpoints.</summary>
@@ -89,7 +93,9 @@ namespace AfterLife.Systems
                 CheckpointId = checkpoint.UniqueId,
                 Dimension = dimensionManager.Current,
                 HitPoints = playerHealth.Current,
-                CarriedOrbs = orbCounter.Carried
+                CarriedOrbs = orbCounter.Carried,
+                HasRing = orbCounter.HasRing,
+                UsedTries = runTries != null ? runTries.Used : 0
             };
 
             data.HeldKeyIds.AddRange(inventory.HeldKeyIds);
@@ -158,7 +164,11 @@ namespace AfterLife.Systems
             isRestoring = true;
 
             RestoreCollected(data);
-            orbCounter.Restore(data.CarriedOrbs);
+            orbCounter.Restore(data.CarriedOrbs, data.HasRing);
+            if (runTries != null)
+            {
+                runTries.Restore(data.UsedTries);
+            }
             RestoreActivated(data);
             RestoreBlocks(data);
             inventory.Restore(data.HeldKeyIds);

@@ -26,6 +26,9 @@ namespace AfterLife.Systems
         // ponytail: a number is enough while levels are never revisited; store IDs if they can be.
         public int Carried { get; private set; }
 
+        /// <summary>True once the ring is carried. Kept here with the other optional finds.</summary>
+        public bool HasRing { get; private set; }
+
         /// <summary>Orbs collected in the whole game.</summary>
         public int Count => Carried + levelCount;
 
@@ -56,11 +59,13 @@ namespace AfterLife.Systems
             Collectible.Collected -= OnCollected;
         }
 
-        /// <summary>Applies a save, after it has hidden this level's collected orbs.</summary>
-        /// <param name="carried">Orbs collected in earlier levels.</param>
-        public void Restore(int carried)
+        /// <summary>Sets the orbs and the ring brought from earlier play.</summary>
+        /// <param name="carried">Orbs from earlier levels.</param>
+        /// <param name="hasRing">True if the ring was already found.</param>
+        public void Restore(int carried, bool hasRing)
         {
             Carried = carried;
+            HasRing = hasRing;
             Recount();
         }
 
@@ -84,6 +89,13 @@ namespace AfterLife.Systems
         /// <param name="item">The pickup that was collected.</param>
         private void OnCollected(Collectible item)
         {
+            if (item.Type == CollectibleType.Ring)
+            {
+                HasRing = true;
+                Changed?.Invoke();
+                return;
+            }
+
             if (item.Type != CollectibleType.Orb)
             {
                 return;

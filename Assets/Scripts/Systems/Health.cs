@@ -29,6 +29,12 @@ namespace AfterLife.Systems
         /// <summary>Current hit points.</summary>
         public int Current { get; private set; }
 
+        /// <summary>True if the latest hit must not use up a try in a final run.</summary>
+        public bool LastHitSparesTry { get; private set; }
+
+        /// <summary>Soul-eaten lines of the latest hit. Empty means the default lines.</summary>
+        public string[] LastDeathLines { get; private set; }
+
         /// <summary>True when no hit points remain.</summary>
         public bool IsDead => Current <= 0;
 
@@ -41,9 +47,11 @@ namespace AfterLife.Systems
             Current = maxHealth;
         }
 
-        /// <summary>Removes hit points unless dead or still invulnerable from the last hit.</summary>
+        /// <summary>Removes hit points unless the object is dead or still invulnerable.</summary>
         /// <param name="amount">Hit points to remove.</param>
-        public void TakeDamage(int amount)
+        /// <param name="sparesTry">True if dying from this hit costs no try in a final run.</param>
+        /// <param name="deathLines">Soul-eaten lines to show if this hit kills.</param>
+        public void TakeDamage(int amount, bool sparesTry = false, string[] deathLines = null)
         {
             if (amount <= 0 || IsDead || Time.time < invulnerableUntil)
             {
@@ -51,6 +59,8 @@ namespace AfterLife.Systems
             }
 
             invulnerableUntil = Time.time + invulnerabilityTime;
+            LastHitSparesTry = sparesTry;
+            LastDeathLines = deathLines;
             Current = Mathf.Max(Current - amount, 0);
             Changed?.Invoke(Current, maxHealth);
             Damaged?.Invoke(this);

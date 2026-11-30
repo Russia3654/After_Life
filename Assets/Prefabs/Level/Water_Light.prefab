@@ -155,6 +155,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AfterLife.Systems.Hazard
   damage: 999999
+  deathLines:
+  - The water closed over you.
+  - Cold, then quiet.
+  - The pictures drift away, one by one.
+  - Somewhere, a machine holds a single note.
 --- !u!114 &1519065347522275936
 MonoBehaviour:
   m_ObjectHideFlags: 0

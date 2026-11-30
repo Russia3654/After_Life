@@ -154,6 +154,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AfterLife.Systems.Hazard
   damage: 1
+  deathLines:
+  - The light you ran to was sharp.
+  - It cut through every picture.
+  - A school gate. A voice. Then nothing.
+  - Somewhere, a machine holds a single note.
 --- !u!114 &1519065347522275936
 MonoBehaviour:
   m_ObjectHideFlags: 0

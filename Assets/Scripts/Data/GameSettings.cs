@@ -17,6 +17,14 @@ namespace AfterLife.Data
         [SerializeField]
         private List<LevelData> levels = new List<LevelData>();
 
+        [Header("Final run")]
+        [Tooltip("How many times the player may try again after dying in a final run.")]
+        [SerializeField, Min(0)]
+        private int runRetries = 3;
+
+        /// <summary>Retries allowed in a final run.</summary>
+        public int RunRetries => runRetries;
+
         /// <summary>Exact name of the main menu scene.</summary>
         public string MenuSceneName => menuSceneName;
 

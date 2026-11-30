@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 using AfterLife.Systems;
+using UnityEngine.UI;
 
 namespace AfterLife.UI
 {
@@ -24,6 +25,10 @@ namespace AfterLife.UI
         [Tooltip("Text for the orb count.")]
         [SerializeField]
         private TMP_Text orbText;
+
+        [Tooltip("Shown once the ring is carried.")]
+        [SerializeField]
+        private Image ringIcon;
 
         [Header("Format")]
         [Tooltip("{0} is the number of keys.")]
@@ -65,6 +70,7 @@ namespace AfterLife.UI
         private void ShowOrbs()
         {
             orbText.text = string.Format(orbFormat, orbs.Count, orbs.Total);
+            ringIcon.enabled = orbs.HasRing;
         }
     }
 }

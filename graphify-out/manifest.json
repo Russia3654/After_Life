@@ -6,15 +6,9 @@
     "semantic_hash": ""
   },
   "Assets/Scripts/Player/PlayerController.cs": {
-    "mtime": 1795424781.5345075,
-    "seen": 1795424901.0176022,
-    "ast_hash": "014f0a09262f91546858d964aeda7c52",
-    "semantic_hash": ""
-  },
-  "Assets/Welcome/Welcome2DScript.cs": {
-    "mtime": 1783057764.0,
-    "seen": 1795422028.8471053,
-    "ast_hash": "b16a00a8ebb3958cb63a03b38a865f8d",
+    "mtime": 1795818434.167406,
+    "seen": 1795819470.9705157,
+    "ast_hash": "f7a1bf9ae0eac1b8516cb67faad9f714",
     "semantic_hash": ""
   },
   "Packages/manifest.json": {
@@ -30,9 +24,9 @@
     "semantic_hash": ""
   },
   "ProjectSettings/Packages/com.unity.learn.iet-framework/Settings.json": {
-    "mtime": 1795419120.2810752,
-    "seen": 1795422028.8471076,
-    "ast_hash": "f4988debef69723381b17eb7606d9421",
+    "mtime": 1795550416.679009,
+    "seen": 1795551521.7682219,
+    "ast_hash": "2177a5c848307b58aacfd34b02d6d8f5",
     "semantic_hash": ""
   },
   "ProjectSettings/SceneTemplateSettings.json": {
@@ -42,9 +36,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1795423361.9893496,
-    "seen": 1795423364.3609705,
-    "ast_hash": "d98383423cd7671a7a9036c5284dd31b",
+    "mtime": 1795991699.5319335,
+    "seen": 1795991926.3208623,
+    "ast_hash": "44270be4ce9dcc8432f70e658ab6386f",
     "semantic_hash": ""
   },
   "ProjectSettings/ProjectVersion.txt": {
@@ -53,10 +47,2968 @@
     "ast_hash": "b5bc1dc12af0c40ad643888bd7b067cc",
     "semantic_hash": ""
   },
-  "Assets/Welcome/2d-template.png": {
-    "mtime": 1783057764.0,
-    "seen": 1795422028.8471107,
-    "ast_hash": "7b666c9379bdf2be2bff6ed6aff20d8f",
+  "Assets/Scripts/Dimensions/Dimension.cs": {
+    "mtime": 1795426843.6122174,
+    "seen": 1795432262.5019953,
+    "ast_hash": "c1dfd7773174b60655213414bcde10f5",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Dimensions/DimensionManager.cs": {
+    "mtime": 1795777718.810988,
+    "seen": 1795778847.1616237,
+    "ast_hash": "e66e3fb35742ce4af4e66b063a6e69c5",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Dimensions/DimensionWorld.cs": {
+    "mtime": 1795731513.7395186,
+    "seen": 1795732529.0290992,
+    "ast_hash": "3b101afde876b4d431e976ae90e5395f",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs": {
+    "mtime": 1796059927.5094478,
+    "seen": 1796071467.7414315,
+    "ast_hash": "adefa3b77f3d6c7ae62b73dd9d50ecee",
+    "semantic_hash": ""
+  },
+  "Assets/Sprites/Square.png": {
+    "mtime": 1790150466.0,
+    "seen": 1795465885.4007387,
+    "ast_hash": "f401b3634515b4b0ad7db05f997d9aee",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Dimensions/DimensionBackground.cs": {
+    "mtime": 1795466226.4849143,
+    "seen": 1795466423.6565394,
+    "ast_hash": "be748c43e06f2b2a2a3131577d910612",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Data/GameEventChannel.cs": {
+    "mtime": 1795472081.004346,
+    "seen": 1795472759.893761,
+    "ast_hash": "b9fbae658cda8e25c45c3cbf7dd49824",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Interactables/Door.cs": {
+    "mtime": 1795865096.2784572,
+    "seen": 1795866852.718127,
+    "ast_hash": "8355326d675ab5f724c7600a30cd0389",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Interactables/Collectible.cs": {
+    "mtime": 1795899060.000217,
+    "seen": 1795900196.4242609,
+    "ast_hash": "e6a0c8231021b2fb24859390be4b0c0d",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Interactables/CollectibleType.cs": {
+    "mtime": 1796061136.8913927,
+    "seen": 1796071467.7414486,
+    "ast_hash": "e53cc1562f041b0ce3e1d838f77be94c",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Interactables/Interactable.cs": {
+    "mtime": 1795818567.8574033,
+    "seen": 1795819470.9705076,
+    "ast_hash": "eb1a3fa9a2452ff24bb375134c6d3592",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Player/PlayerInteractor.cs": {
+    "mtime": 1795552144.853267,
+    "seen": 1795552250.5180075,
+    "ast_hash": "c66d598f9daef406bd7cbc90aefdbe3c",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Interactables/Switch.cs": {
+    "mtime": 1795866781.41057,
+    "seen": 1795866852.7181408,
+    "ast_hash": "f38976294026c3b3f18fdf53e363aee8",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Interactables/PressurePlate.cs": {
+    "mtime": 1795818698.0746813,
+    "seen": 1795819470.9705117,
+    "ast_hash": "929f28b85184e173378e8383374f2a95",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Interactables/KeyLock.cs": {
+    "mtime": 1795865417.9284601,
+    "seen": 1795866852.7181325,
+    "ast_hash": "259595db45eb42b0748bf05e8408dda3",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Systems/KeyInventory.cs": {
+    "mtime": 1795766518.7924922,
+    "seen": 1795767561.9108613,
+    "ast_hash": "1bbf32f03e0c3db11edd0b842aaacfe0",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Interactables/Checkpoint.cs": {
+    "mtime": 1795818763.3909395,
+    "seen": 1795819470.9705,
+    "ast_hash": "19a1d518ebdb60eb67a71348ce4fadf2",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Interactables/LevelExit.cs": {
+    "mtime": 1795819505.7514033,
+    "seen": 1795820502.3418298,
+    "ast_hash": "b72e0fa2853bd8ea4af10685c3bda8c6",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Interactables/PushableBlock.cs": {
+    "mtime": 1795730873.2585816,
+    "seen": 1795731319.7698147,
+    "ast_hash": "4d174621740bab21026e158ad03366ab",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Systems/Health.cs": {
+    "mtime": 1796059839.4125857,
+    "seen": 1796071467.741468,
+    "ast_hash": "9d3f007d594264cc731eada21ba03d46",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Systems/Hazard.cs": {
+    "mtime": 1796059911.7372026,
+    "seen": 1796071467.7414672,
+    "ast_hash": "99d7e28a68b61d9e2dc98af4f91f3496",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Player/PlayerRespawn.cs": {
+    "mtime": 1795877514.182839,
+    "seen": 1795877724.0449545,
+    "ast_hash": "648319cb517f1adfa073324fc58d535b",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Data/EnemyData.cs": {
+    "mtime": 1796038454.4805617,
+    "seen": 1796071467.741416,
+    "ast_hash": "17e97d5990f4add838d8b36345622764",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Enemies/Enemy.cs": {
+    "mtime": 1796038518.4657066,
+    "seen": 1796071467.7414365,
+    "ast_hash": "7e4df231d5bfac2ac6f54d2e7bb302f6",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Enemies/PatrolEnemy.cs": {
+    "mtime": 1795733204.252415,
+    "seen": 1795733316.1030471,
+    "ast_hash": "416c50bebcd9a8991425abf792ea80e6",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Enemies/ChaserEnemy.cs": {
+    "mtime": 1795984547.5300126,
+    "seen": 1795991926.320812,
+    "ast_hash": "0db02d95f3f487db64523f3fb4171fae",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Data/LevelData.cs": {
+    "mtime": 1795899717.1575634,
+    "seen": 1795900196.4242465,
+    "ast_hash": "347572ec51483f8e3f18184a47bee737",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Data/BlockState.cs": {
+    "mtime": 1795730048.3470538,
+    "seen": 1795730345.8565288,
+    "ast_hash": "8bcc9484e5c183f29bbccaa36bc603ad",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Data/SaveData.cs": {
+    "mtime": 1796061172.4727552,
+    "seen": 1796071467.7414243,
+    "ast_hash": "9bb69479b9846148b09c7da2c967fc50",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Systems/SaveSystem.cs": {
+    "mtime": 1795730145.1228266,
+    "seen": 1795730345.8565595,
+    "ast_hash": "1d4c033c1a57aaf3183404ceef6ce598",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Systems/LevelSaver.cs": {
+    "mtime": 1796061340.1267138,
+    "seen": 1796071467.7414699,
+    "ast_hash": "7b156a907385b4c2d90a794068b24a8d",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Data/GameSettings.cs": {
+    "mtime": 1796037722.4639728,
+    "seen": 1796071467.741421,
+    "ast_hash": "b1cc0c630386893ccc715ab60cfc5b57",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Systems/GameManager.cs": {
+    "mtime": 1796061370.085544,
+    "seen": 1796071467.741466,
+    "ast_hash": "f1f18c0130eb80364314295415f88a9e",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/ScreenFader.cs": {
+    "mtime": 1795776423.0415058,
+    "seen": 1795777448.2707043,
+    "ast_hash": "72b387e88fe55c852dc58d65837df197",
+    "semantic_hash": ""
+  },
+  "Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt": {
+    "mtime": 1690040293.0,
+    "seen": 1795760999.7265124,
+    "ast_hash": "a4b00b7892bfb2fc9398e7f292af5b3d",
+    "semantic_hash": ""
+  },
+  "Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt": {
+    "mtime": 1690040293.0,
+    "seen": 1795760999.7265134,
+    "ast_hash": "345c77ed32179f5f982dcf8e2b1d92af",
+    "semantic_hash": ""
+  },
+  "Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt": {
+    "mtime": 1690040293.0,
+    "seen": 1795760999.726514,
+    "ast_hash": "d52dd40acd32a62df3bc764b1e783ddf",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/HealthDisplay.cs": {
+    "mtime": 1795761245.2483678,
+    "seen": 1795762168.835074,
+    "ast_hash": "e1136a6c302a27e87218c37779f91291",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Systems/OrbCounter.cs": {
+    "mtime": 1796062243.8141258,
+    "seen": 1796071467.7414713,
+    "ast_hash": "24971ca043cd3f36b685192c318a6291",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/CollectibleDisplay.cs": {
+    "mtime": 1796062289.7615006,
+    "seen": 1796071467.7414782,
+    "ast_hash": "06d9b73a7c91108d806298de9418691e",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/ClueDisplay.cs": {
+    "mtime": 1795899082.8062115,
+    "seen": 1795900196.4242837,
+    "ast_hash": "d16eabd414d548cfafbbc4ddd9e83ab7",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/PauseMenu.cs": {
+    "mtime": 1795775130.1215935,
+    "seen": 1795776327.0366042,
+    "ast_hash": "61a96bcaf0db9856228c7ab351cc70ac",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/MainMenu.cs": {
+    "mtime": 1795819750.5485883,
+    "seen": 1795820502.341848,
+    "ast_hash": "973d099fd6ab7504d0d2b8f45d670003",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Systems/AudioManager.cs": {
+    "mtime": 1796061414.3488226,
+    "seen": 1796071467.741464,
+    "ast_hash": "69d1410d028b7501ffb7326be6e500c3",
+    "semantic_hash": ""
+  },
+  "Assets/Audio/012_Sirens_in_Darkness.mp3": {
+    "mtime": 1795778070.6764014,
+    "seen": 1795778847.161667,
+    "ast_hash": "572c80b812032656269a848b304a3e32",
+    "semantic_hash": ""
+  },
+  "Assets/Audio/confirmation_004.ogg": {
+    "mtime": 1795778245.9539635,
+    "seen": 1795819470.970554,
+    "ast_hash": "ca5d476bb550e2640795745fc5ac8e26",
+    "semantic_hash": ""
+  },
+  "Assets/Audio/drop_002.ogg": {
+    "mtime": 1795778245.9633958,
+    "seen": 1795819470.9705548,
+    "ast_hash": "c93648d84483c6ba9c375ba570ab1648",
+    "semantic_hash": ""
+  },
+  "Assets/Audio/error_005.ogg": {
+    "mtime": 1795778245.997752,
+    "seen": 1795819470.970556,
+    "ast_hash": "b6723b1ad48ef3c9b743ab2f81a53318",
+    "semantic_hash": ""
+  },
+  "Assets/Audio/glass_004.ogg": {
+    "mtime": 1795778246.0332909,
+    "seen": 1795819470.9705565,
+    "ast_hash": "1deb2dd2520d64eb074f37ea1ee9ac6e",
+    "semantic_hash": ""
+  },
+  "Assets/Audio/impactMetal_003.ogg": {
+    "mtime": 1795815573.7673924,
+    "seen": 1795819470.9705572,
+    "ast_hash": "cde4429e6b13125a3ac3595dece561f4",
+    "semantic_hash": ""
+  },
+  "Assets/Audio/lowFrequency_explosion_000.ogg": {
+    "mtime": 1795815573.8622122,
+    "seen": 1795819470.9705577,
+    "ast_hash": "d80b3c0f2ec66801751a87ed8fc49901",
+    "semantic_hash": ""
+  },
+  "Assets/Audio/minimize_006.ogg": {
+    "mtime": 1795778246.1595645,
+    "seen": 1795819470.97056,
+    "ast_hash": "8e9c01863a3bb941038616aa5c63b42a",
+    "semantic_hash": ""
+  },
+  "Assets/Audio/question_001.ogg": {
+    "mtime": 1795778246.215609,
+    "seen": 1795819470.9705608,
+    "ast_hash": "f8363411fb13c2bc8ea0473baf760e6e",
+    "semantic_hash": ""
+  },
+  "Assets/Audio/switch_005.ogg": {
+    "mtime": 1795778246.3665159,
+    "seen": 1795819470.9705617,
+    "ast_hash": "d921a7714bb765a6276567786e688672",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/IntroCutscene.cs": {
+    "mtime": 1795819679.7597687,
+    "seen": 1795820502.3418467,
+    "ast_hash": "9f63e7dc6042e8c19b9a90d983b45ea2",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/UIDrift.cs": {
+    "mtime": 1795824824.7724228,
+    "seen": 1795825121.7238998,
+    "ast_hash": "c05b69d5ee10499cadab0b436312b2d2",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/UIFlipbook.cs": {
+    "mtime": 1795824865.9504294,
+    "seen": 1795825121.7239025,
+    "ast_hash": "1a300b77e6be00ec1a5226646eabbba7",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Systems/SpriteFlipbook.cs": {
+    "mtime": 1795853434.3113818,
+    "seen": 1795854307.975207,
+    "ast_hash": "70b080bac66bf7f0516d17f6a0a1b192",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Systems/ParallaxLayer.cs": {
+    "mtime": 1795869753.064615,
+    "seen": 1795870447.563492,
+    "ast_hash": "5c8d1fb7fe9d603f04f789d85556c7b0",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Dimensions/DimensionAnimation.cs": {
+    "mtime": 1795865053.3892329,
+    "seen": 1795866852.7180896,
+    "ast_hash": "a32b94b6684c2e16fee1d488f86c27f9",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Dimensions/DimensionSprite.cs": {
+    "mtime": 1795863410.0464058,
+    "seen": 1795866852.7181025,
+    "ast_hash": "e2ae7f2bf349519e206638a4105a48a2",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/CheckpointHint.cs": {
+    "mtime": 1795872305.6656432,
+    "seen": 1795875412.2228422,
+    "ast_hash": "a3ac27e123d367a223874a68ca49159a",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Interactables/DoorHandle.cs": {
+    "mtime": 1795889202.011,
+    "seen": 1795890923.377792,
+    "ast_hash": "b7bf932e37eface3a9e44718ef260c5e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_door_0.png": {
+    "mtime": 1795863894.625258,
+    "seen": 1795890923.3778694,
+    "ast_hash": "b163776b429c32c2ab6c43b41c5a2834",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_door_1.png": {
+    "mtime": 1795863894.6342578,
+    "seen": 1795890923.3778706,
+    "ast_hash": "9c94ce3b93ae66ec802b61eb376d9715",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_door_2.png": {
+    "mtime": 1795863894.6423168,
+    "seen": 1795890923.3778713,
+    "ast_hash": "dcae00edcc7bbcb047295a9c1334226e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_door_3.png": {
+    "mtime": 1795863894.6513531,
+    "seen": 1795890923.3778722,
+    "ast_hash": "42e9462a02db3685f834ed2dd99a1645",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_door_4.png": {
+    "mtime": 1795863894.6581328,
+    "seen": 1795890923.377873,
+    "ast_hash": "cca70c40c5b57740db6994d6179fb3ac",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_homedoor_0.png": {
+    "mtime": 1795888189.9223614,
+    "seen": 1795890923.377874,
+    "ast_hash": "da56e7c7deb7fc470765f589d99df5d8",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_homedoor_1.png": {
+    "mtime": 1795888189.9354863,
+    "seen": 1795890923.3778744,
+    "ast_hash": "ff21f945931ad468bf329c4f191be0a4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_homedoor_2.png": {
+    "mtime": 1795888189.9451306,
+    "seen": 1795890923.377875,
+    "ast_hash": "d9e0837e04941b6089c918b4e7775f0a",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_homedoor_3.png": {
+    "mtime": 1795888189.9542007,
+    "seen": 1795890923.377876,
+    "ast_hash": "e5c2cd6d92068cb848b566501a5b278f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_homedoor_4.png": {
+    "mtime": 1795888189.961297,
+    "seen": 1795890923.3778768,
+    "ast_hash": "169888b0ee48e845b1e2a9dc9daf4b08",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_door_0.png": {
+    "mtime": 1795863894.6262577,
+    "seen": 1795890923.3778772,
+    "ast_hash": "9db5850a207164bf1351ff69bcd1a5bd",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_door_1.png": {
+    "mtime": 1795863894.6362646,
+    "seen": 1795890923.377878,
+    "ast_hash": "45d486fc8f32b54802ea57dee651407d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_door_2.png": {
+    "mtime": 1795863894.6443844,
+    "seen": 1795890923.3778787,
+    "ast_hash": "5b9949c5edead30213f11055ee229b1b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_door_3.png": {
+    "mtime": 1795863894.6528635,
+    "seen": 1795890923.3778796,
+    "ast_hash": "12333fc879a3f6fcfd75a713bd3037b9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_door_4.png": {
+    "mtime": 1795863894.6596472,
+    "seen": 1795890923.3778803,
+    "ast_hash": "4cbbb7f39bc322ff72832c48f5535159",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_homedoor_0.png": {
+    "mtime": 1795888189.9238656,
+    "seen": 1795890923.377881,
+    "ast_hash": "c134d9283881c61c71bb3b482544d76c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_homedoor_1.png": {
+    "mtime": 1795888189.9364886,
+    "seen": 1795890923.3778818,
+    "ast_hash": "25faf09dcb04698228e2d01f5bd07851",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_homedoor_2.png": {
+    "mtime": 1795888189.9476302,
+    "seen": 1795890923.3778827,
+    "ast_hash": "b73d094febc677fdf9e206cb76f943b3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_homedoor_3.png": {
+    "mtime": 1795888189.955202,
+    "seen": 1795890923.3778837,
+    "ast_hash": "4277e8e2c130b4b37b8787d8e9fbd018",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_homedoor_4.png": {
+    "mtime": 1795888189.9628239,
+    "seen": 1795890923.3778841,
+    "ast_hash": "891073a3050b3028c5daf30d40320f77",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_hound_0.png": {
+    "mtime": 1795826443.2271714,
+    "seen": 1795890923.3778849,
+    "ast_hash": "e2a3c39026ef9de555f56b8874a5eb8f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_hound_1.png": {
+    "mtime": 1795826443.231714,
+    "seen": 1795890923.3778853,
+    "ast_hash": "31f510c66158d19486911e05068e8d20",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_hound_2.png": {
+    "mtime": 1795826443.2332213,
+    "seen": 1795890923.3778863,
+    "ast_hash": "f9f4140138c90c86f1b826cf6f2f06c6",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_hound_3.png": {
+    "mtime": 1795826443.2357485,
+    "seen": 1795890923.3778868,
+    "ast_hash": "c6e50a799d94324942c4c0a17ceea2c8",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_hound_4.png": {
+    "mtime": 1795826443.2372918,
+    "seen": 1795890923.3778877,
+    "ast_hash": "b2bbd6e671c028a19a4ab034c71580ec",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_hound_5.png": {
+    "mtime": 1795826443.238845,
+    "seen": 1795890923.3778884,
+    "ast_hash": "5e9bd6490caaf2003ec358ae3b9c2702",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_hound_6.png": {
+    "mtime": 1795826443.2409222,
+    "seen": 1795890923.3778894,
+    "ast_hash": "eedbe724404cb38e95152f9ddc41a69b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_hound_7.png": {
+    "mtime": 1795826443.2424486,
+    "seen": 1795890923.37789,
+    "ast_hash": "1c9a4e5084f667f92ec028cf0a98889b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_watcher_0.png": {
+    "mtime": 1795826443.243448,
+    "seen": 1795890923.3778908,
+    "ast_hash": "79209a8a9c71dae0062a61de7836304e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_watcher_1.png": {
+    "mtime": 1795826443.2455907,
+    "seen": 1795890923.3778915,
+    "ast_hash": "018972a33d9dfe366ba1ff72e4405512",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_watcher_2.png": {
+    "mtime": 1795826443.2476978,
+    "seen": 1795890923.3778923,
+    "ast_hash": "7d583f78083d50da10dc4e97f147a7d9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_watcher_3.png": {
+    "mtime": 1795826443.2486985,
+    "seen": 1795890923.3778932,
+    "ast_hash": "7cd5d9dbf8d2120366079274ffe984d9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_watcher_4.png": {
+    "mtime": 1795826443.2502625,
+    "seen": 1795890923.377894,
+    "ast_hash": "79209a8a9c71dae0062a61de7836304e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_watcher_5.png": {
+    "mtime": 1795826443.251275,
+    "seen": 1795890923.3778946,
+    "ast_hash": "a597ef750104a50586fe5f60b292103c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_watcher_6.png": {
+    "mtime": 1795826443.2517843,
+    "seen": 1795890923.3778954,
+    "ast_hash": "a36b31b9c638c62951d4ca4cc02d8937",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/LIght/enemy_light_watcher_7.png": {
+    "mtime": 1795826443.2527928,
+    "seen": 1795890923.3778963,
+    "ast_hash": "d696a7f2e514fb48631ff3d0d30a12e4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_hound_0.png": {
+    "mtime": 1795826443.2553055,
+    "seen": 1795890923.377897,
+    "ast_hash": "60ff73a2eef0c9cdc0e8d01630284c87",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_hound_1.png": {
+    "mtime": 1795826443.2568526,
+    "seen": 1795890923.3778977,
+    "ast_hash": "d2221795acaa81b56419ffaa33888de4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_hound_2.png": {
+    "mtime": 1795826443.2583647,
+    "seen": 1795890923.3778985,
+    "ast_hash": "49a58e1f2319d12af482cabcc4d89b1c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_hound_3.png": {
+    "mtime": 1795826443.2593749,
+    "seen": 1795890923.377899,
+    "ast_hash": "aa8ded49c305bfc183f7d3fbbafa4abf",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_hound_4.png": {
+    "mtime": 1795826443.2623997,
+    "seen": 1795890923.3779,
+    "ast_hash": "690f6b9964cbcb41b138859805aff4f4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_hound_5.png": {
+    "mtime": 1795826443.2649014,
+    "seen": 1795890923.3779006,
+    "ast_hash": "06f79ff7ed21232146497ed241c39fba",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_hound_6.png": {
+    "mtime": 1795826443.2664359,
+    "seen": 1795890923.3779013,
+    "ast_hash": "5e9746dd16b15cda31cc449b56654048",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_hound_7.png": {
+    "mtime": 1795826443.2679558,
+    "seen": 1795890923.377902,
+    "ast_hash": "b6c56ce9d7f991ab13cd90ec62a2bc12",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_watcher_0.png": {
+    "mtime": 1795826443.2689652,
+    "seen": 1795890923.3779027,
+    "ast_hash": "064038e537e06a852a52320902e6f0e9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_watcher_1.png": {
+    "mtime": 1795826443.2719848,
+    "seen": 1795890923.3779037,
+    "ast_hash": "72da04086d4517d8d6b9bd4853431a38",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_watcher_2.png": {
+    "mtime": 1795826443.272993,
+    "seen": 1795890923.3779044,
+    "ast_hash": "623ed99adab4aa9a23c6eb63f7331026",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_watcher_3.png": {
+    "mtime": 1795826443.2755065,
+    "seen": 1795890923.3779051,
+    "ast_hash": "456847250c6618ec72827e6ecaf8a329",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_watcher_4.png": {
+    "mtime": 1795826443.2780206,
+    "seen": 1795890923.3779058,
+    "ast_hash": "90c2d100aac5fe320bf25ae1ebb2f134",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_watcher_5.png": {
+    "mtime": 1795826443.2805312,
+    "seen": 1795890923.3779068,
+    "ast_hash": "200fc5bbe35cf98f34823c6edf5f83f7",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_watcher_6.png": {
+    "mtime": 1795826443.2843113,
+    "seen": 1795890923.3779073,
+    "ast_hash": "568f0688509aac88a4c9bb7a0e44bcf0",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/enemy_shadow_watcher_7.png": {
+    "mtime": 1795826443.2848144,
+    "seen": 1795890923.377908,
+    "ast_hash": "94b5343197555ce07f16233bd338ad53",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Levers/Light/anim_light_lever_0.png": {
+    "mtime": 1795863894.6627738,
+    "seen": 1795890923.3779116,
+    "ast_hash": "84b216e41b7fdef0af5c9ddba043da43",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Levers/Light/anim_light_lever_1.png": {
+    "mtime": 1795863894.6642969,
+    "seen": 1795890923.3779123,
+    "ast_hash": "200535c16e11c46882d490f50c7529e7",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Levers/Light/anim_light_lever_2.png": {
+    "mtime": 1795863894.665807,
+    "seen": 1795890923.377913,
+    "ast_hash": "8839fa12494a51ee0994fb34c80d4be3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Levers/Light/anim_light_lever_3.png": {
+    "mtime": 1795863894.6668558,
+    "seen": 1795890923.377914,
+    "ast_hash": "dc30d52fdb8dcdc64ac4bfbb67c6ef38",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Levers/Shadow/anim_shadow_lever_0.png": {
+    "mtime": 1795863894.6632912,
+    "seen": 1795890923.3779147,
+    "ast_hash": "7def77f203abb26925366e995d7afabb",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Levers/Shadow/anim_shadow_lever_1.png": {
+    "mtime": 1795863894.6648023,
+    "seen": 1795890923.3779154,
+    "ast_hash": "315800620ba4c02785d0505648904140",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Levers/Shadow/anim_shadow_lever_2.png": {
+    "mtime": 1795863894.665807,
+    "seen": 1795890923.377916,
+    "ast_hash": "bcfa49dbbeeeea29419d720ea26c19d2",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Levers/Shadow/anim_shadow_lever_3.png": {
+    "mtime": 1795863894.6673598,
+    "seen": 1795890923.3779166,
+    "ast_hash": "375d8314b181aec57bc23058349b7be3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Locks/Light/anim_light_lock_0.png": {
+    "mtime": 1795863894.6673598,
+    "seen": 1795890923.3779175,
+    "ast_hash": "1f36171e63aa5d5d3bef9c28d349963e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Locks/Light/anim_light_lock_1.png": {
+    "mtime": 1795863894.6683643,
+    "seen": 1795890923.3779182,
+    "ast_hash": "f1a4bf4ef9daa3dff7b187edbbf305d3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Locks/Light/anim_light_lock_2.png": {
+    "mtime": 1795863894.6693645,
+    "seen": 1795890923.377919,
+    "ast_hash": "eb77b574f8a5772f551cb735d5769836",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Locks/Light/anim_light_lock_3.png": {
+    "mtime": 1795863894.671115,
+    "seen": 1795890923.3779194,
+    "ast_hash": "4723c64743bef4e913f3029c2c3f4ee9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Locks/Light/anim_light_lock_4.png": {
+    "mtime": 1795863894.67212,
+    "seen": 1795890923.3779202,
+    "ast_hash": "f80b4b2ace65f2336b2a4b37707c2aca",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Locks/Shadow/anim_shadow_lock_0.png": {
+    "mtime": 1795863894.6683643,
+    "seen": 1795890923.377921,
+    "ast_hash": "8855fa246389097ca1705ba07032385d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Locks/Shadow/anim_shadow_lock_1.png": {
+    "mtime": 1795863894.6693645,
+    "seen": 1795890923.3779216,
+    "ast_hash": "9b5050a0b45991f830e57ab2014ce78a",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Locks/Shadow/anim_shadow_lock_2.png": {
+    "mtime": 1795863894.6693645,
+    "seen": 1795890923.3779223,
+    "ast_hash": "688190f520d5bc24692833c54c349582",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Locks/Shadow/anim_shadow_lock_3.png": {
+    "mtime": 1795863894.671115,
+    "seen": 1795890923.3779228,
+    "ast_hash": "02ee3aa3240ab57328b1a78dbc3e3f93",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Locks/Shadow/anim_shadow_lock_4.png": {
+    "mtime": 1795863894.67212,
+    "seen": 1795890923.3779235,
+    "ast_hash": "028937cff01789b83096935a408fff47",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Light/item_light_orb_0.png": {
+    "mtime": 1795826570.2413964,
+    "seen": 1795890923.3779244,
+    "ast_hash": "d0b2a95a0693b3a6e0e992593a7d3b3d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Light/item_light_orb_1.png": {
+    "mtime": 1795826570.2413964,
+    "seen": 1795890923.3779252,
+    "ast_hash": "1bd209b0dd260c0daae0c6a7b15bbae7",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Light/item_light_orb_2.png": {
+    "mtime": 1795826570.2413964,
+    "seen": 1795890923.3779259,
+    "ast_hash": "b08a8ca6165c378be7ea72234b36b468",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Light/item_light_orb_3.png": {
+    "mtime": 1795826570.2413964,
+    "seen": 1795890923.3779266,
+    "ast_hash": "034bac1b368519e00093950bda82d0af",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Light/item_light_orb_4.png": {
+    "mtime": 1795826570.2429025,
+    "seen": 1795890923.3779275,
+    "ast_hash": "92dda8e325ae961df1c9f2570c0dd9db",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Light/item_light_orb_5.png": {
+    "mtime": 1795826570.2429025,
+    "seen": 1795890923.3779283,
+    "ast_hash": "a5ce1020d994f17cb61bd4e6d7e0407c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Light/item_light_orb_6.png": {
+    "mtime": 1795826570.2429025,
+    "seen": 1795890923.377929,
+    "ast_hash": "d55d28dec59dcc46b42475f8d66126e4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Light/item_light_orb_7.png": {
+    "mtime": 1795826570.2429025,
+    "seen": 1795890923.3779297,
+    "ast_hash": "500096c0610fbe608065338a18b17207",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Shadow/item_shadow_orb_0.png": {
+    "mtime": 1795826570.243912,
+    "seen": 1795890923.3779304,
+    "ast_hash": "0f36e6c68569e567b102fa0df223dd65",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Shadow/item_shadow_orb_1.png": {
+    "mtime": 1795826570.243912,
+    "seen": 1795890923.377931,
+    "ast_hash": "988e1a1c31740af5733b97425c4b9d09",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Shadow/item_shadow_orb_2.png": {
+    "mtime": 1795826570.243912,
+    "seen": 1795890923.3779318,
+    "ast_hash": "2c056fcedbc668c8af2e3a939402058c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Shadow/item_shadow_orb_3.png": {
+    "mtime": 1795826570.243912,
+    "seen": 1795890923.3779325,
+    "ast_hash": "27384ed13586f645d158614b3f15ac5e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Shadow/item_shadow_orb_4.png": {
+    "mtime": 1795826570.2449093,
+    "seen": 1795890923.3779333,
+    "ast_hash": "0571f2c48ca988e78188ef9cce482939",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Shadow/item_shadow_orb_5.png": {
+    "mtime": 1795826570.2453089,
+    "seen": 1795890923.377934,
+    "ast_hash": "24be3adbd1daebba5325f016b684603a",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Shadow/item_shadow_orb_6.png": {
+    "mtime": 1795826570.2458131,
+    "seen": 1795890923.377935,
+    "ast_hash": "7da892d20046602f7c9b757a18351928",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Shadow/item_shadow_orb_7.png": {
+    "mtime": 1795826570.2458131,
+    "seen": 1795890923.3779356,
+    "ast_hash": "8e720d992ca0520291636ce4c91f29e9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_00.png": {
+    "mtime": 1795822656.83867,
+    "seen": 1795890923.3779368,
+    "ast_hash": "f681d82f71afd4969b41453b88abf739",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_01.png": {
+    "mtime": 1795822656.83867,
+    "seen": 1795890923.3779376,
+    "ast_hash": "5bf88e3cb1fced82ac55b949fb1cec99",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_02.png": {
+    "mtime": 1795822656.83867,
+    "seen": 1795890923.3779385,
+    "ast_hash": "690c463405971fdea20ecea782aaef04",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_03.png": {
+    "mtime": 1795822656.8396697,
+    "seen": 1795890923.3779392,
+    "ast_hash": "e84a238c97d7b2db508f605aa10e65e6",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_04.png": {
+    "mtime": 1795822656.8396697,
+    "seen": 1795890923.37794,
+    "ast_hash": "8a80a9047c373df3f5c9a74e2170e06c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_05.png": {
+    "mtime": 1795822656.841175,
+    "seen": 1795890923.3779404,
+    "ast_hash": "c9146a77de9de5e80bea80aa7ba10852",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_06.png": {
+    "mtime": 1795822656.841175,
+    "seen": 1795890923.3779416,
+    "ast_hash": "7a2a1d1f01eed52dc9d0066766a4cc7a",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_07.png": {
+    "mtime": 1795822656.842182,
+    "seen": 1795890923.377942,
+    "ast_hash": "9d5e704988e47ce570bd6a28359fb2ba",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_08.png": {
+    "mtime": 1795822656.8433094,
+    "seen": 1795890923.3779428,
+    "ast_hash": "f681d82f71afd4969b41453b88abf739",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_09.png": {
+    "mtime": 1795822656.8443077,
+    "seen": 1795890923.3779433,
+    "ast_hash": "5bf88e3cb1fced82ac55b949fb1cec99",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_10.png": {
+    "mtime": 1795822656.8453066,
+    "seen": 1795890923.377944,
+    "ast_hash": "690c463405971fdea20ecea782aaef04",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_11.png": {
+    "mtime": 1795822656.8458126,
+    "seen": 1795890923.3779445,
+    "ast_hash": "e84a238c97d7b2db508f605aa10e65e6",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_12.png": {
+    "mtime": 1795822656.8463323,
+    "seen": 1795890923.3779454,
+    "ast_hash": "8a80a9047c373df3f5c9a74e2170e06c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_13.png": {
+    "mtime": 1795822656.8463323,
+    "seen": 1795890923.3779461,
+    "ast_hash": "c9146a77de9de5e80bea80aa7ba10852",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_14.png": {
+    "mtime": 1795822656.8473384,
+    "seen": 1795890923.3779466,
+    "ast_hash": "7a2a1d1f01eed52dc9d0066766a4cc7a",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_15.png": {
+    "mtime": 1795822656.8473384,
+    "seen": 1795890923.3779473,
+    "ast_hash": "9d5e704988e47ce570bd6a28359fb2ba",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_16.png": {
+    "mtime": 1795822656.8485968,
+    "seen": 1795890923.3779478,
+    "ast_hash": "f681d82f71afd4969b41453b88abf739",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_17.png": {
+    "mtime": 1795822656.8485968,
+    "seen": 1795890923.377949,
+    "ast_hash": "5bf88e3cb1fced82ac55b949fb1cec99",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_18.png": {
+    "mtime": 1795822656.8495975,
+    "seen": 1795890923.3779495,
+    "ast_hash": "690c463405971fdea20ecea782aaef04",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_19.png": {
+    "mtime": 1795822656.8505967,
+    "seen": 1795890923.3779502,
+    "ast_hash": "e84a238c97d7b2db508f605aa10e65e6",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_20.png": {
+    "mtime": 1795822656.8505967,
+    "seen": 1795890923.377951,
+    "ast_hash": "8a80a9047c373df3f5c9a74e2170e06c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_21.png": {
+    "mtime": 1795822656.8505967,
+    "seen": 1795890923.3779519,
+    "ast_hash": "c9146a77de9de5e80bea80aa7ba10852",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_22.png": {
+    "mtime": 1795822656.8505967,
+    "seen": 1795890923.3779526,
+    "ast_hash": "e5baacc8cbfeaacb5f064525f357ee67",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Player/spirit_23.png": {
+    "mtime": 1795822656.8521597,
+    "seen": 1795890923.377953,
+    "ast_hash": "9d5e704988e47ce570bd6a28359fb2ba",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_hound_0.png": {
+    "mtime": 1795826443.2271714,
+    "seen": 1795893955.9547212,
+    "ast_hash": "e2a3c39026ef9de555f56b8874a5eb8f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_hound_1.png": {
+    "mtime": 1795826443.231714,
+    "seen": 1795893955.954723,
+    "ast_hash": "31f510c66158d19486911e05068e8d20",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_hound_2.png": {
+    "mtime": 1795826443.2332213,
+    "seen": 1795893955.9547236,
+    "ast_hash": "f9f4140138c90c86f1b826cf6f2f06c6",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_hound_3.png": {
+    "mtime": 1795826443.2357485,
+    "seen": 1795893955.9547243,
+    "ast_hash": "c6e50a799d94324942c4c0a17ceea2c8",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_hound_4.png": {
+    "mtime": 1795826443.2372918,
+    "seen": 1795893955.954725,
+    "ast_hash": "b2bbd6e671c028a19a4ab034c71580ec",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_hound_5.png": {
+    "mtime": 1795826443.238845,
+    "seen": 1795893955.9547262,
+    "ast_hash": "5e9bd6490caaf2003ec358ae3b9c2702",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_hound_6.png": {
+    "mtime": 1795826443.2409222,
+    "seen": 1795893955.954727,
+    "ast_hash": "eedbe724404cb38e95152f9ddc41a69b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_hound_7.png": {
+    "mtime": 1795826443.2424486,
+    "seen": 1795893955.9547276,
+    "ast_hash": "1c9a4e5084f667f92ec028cf0a98889b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_watcher_0.png": {
+    "mtime": 1795826443.243448,
+    "seen": 1795893955.9547286,
+    "ast_hash": "79209a8a9c71dae0062a61de7836304e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_watcher_1.png": {
+    "mtime": 1795826443.2455907,
+    "seen": 1795893955.9547296,
+    "ast_hash": "018972a33d9dfe366ba1ff72e4405512",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_watcher_2.png": {
+    "mtime": 1795826443.2476978,
+    "seen": 1795893955.9547305,
+    "ast_hash": "7d583f78083d50da10dc4e97f147a7d9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_watcher_3.png": {
+    "mtime": 1795826443.2486985,
+    "seen": 1795893955.9547317,
+    "ast_hash": "7cd5d9dbf8d2120366079274ffe984d9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_watcher_4.png": {
+    "mtime": 1795826443.2502625,
+    "seen": 1795893955.9547327,
+    "ast_hash": "79209a8a9c71dae0062a61de7836304e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_watcher_5.png": {
+    "mtime": 1795826443.251275,
+    "seen": 1795893955.9547334,
+    "ast_hash": "a597ef750104a50586fe5f60b292103c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_watcher_6.png": {
+    "mtime": 1795826443.2517843,
+    "seen": 1795893955.954734,
+    "ast_hash": "a36b31b9c638c62951d4ca4cc02d8937",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Light/enemy_light_watcher_7.png": {
+    "mtime": 1795826443.2527928,
+    "seen": 1795893955.9547348,
+    "ast_hash": "d696a7f2e514fb48631ff3d0d30a12e4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Light/Props/decor_light_apt_window.png": {
+    "mtime": 1795878153.2806654,
+    "seen": 1795893955.9548013,
+    "ast_hash": "503a91a23a749cc12c8448702f8e47ee",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Light/Props/decor_light_mailbox.png": {
+    "mtime": 1795885306.1692896,
+    "seen": 1795893955.9548023,
+    "ast_hash": "8e331bed9fea9f6b8c32ae1a9f952b8e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Light/Props/decor_light_picture.png": {
+    "mtime": 1795885306.1728103,
+    "seen": 1795893955.954803,
+    "ast_hash": "f27582c860af5cf16a8d28006d700deb",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Light/Props/decor_light_plant.png": {
+    "mtime": 1795885306.1718097,
+    "seen": 1795893955.9548037,
+    "ast_hash": "0f8711772433a9636fe87ab0de56d148",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Light/Props/decor_light_rug.png": {
+    "mtime": 1795885306.1738114,
+    "seen": 1795893955.9548044,
+    "ast_hash": "87e6325c677293803f58e68116f5e362",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Light/Props/decor_light_sofa.png": {
+    "mtime": 1795885306.1702979,
+    "seen": 1795893955.954805,
+    "ast_hash": "82d935722f2ecb9c4d27407015385857",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Light/Props/decor_light_table.png": {
+    "mtime": 1795885306.1708028,
+    "seen": 1795893955.9548059,
+    "ast_hash": "46d880fef8e337c68f592df3891c6691",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Light/Props/decor_light_tv.png": {
+    "mtime": 1795885306.1728103,
+    "seen": 1795893955.9548066,
+    "ast_hash": "281e70923b159956a5d0a30bef33e961",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Light/Terraine/tile_light_apt_floor.png": {
+    "mtime": 1795878153.2806654,
+    "seen": 1795893955.954807,
+    "ast_hash": "60821ccaf0f1f535ba2e6203a635c404",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Light/Terraine/tile_light_apt_frame.png": {
+    "mtime": 1795878153.2806654,
+    "seen": 1795893955.9548078,
+    "ast_hash": "4a060ac7357de42c07b62ba8ce4c2eb4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Light/Terraine/tile_light_apt_roof.png": {
+    "mtime": 1795878153.2806654,
+    "seen": 1795893955.9548085,
+    "ast_hash": "8d3237d4f27b7a208fad5e9fde671f94",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Light/Terraine/tile_light_apt_wall.png": {
+    "mtime": 1795878153.2791607,
+    "seen": 1795893955.9548092,
+    "ast_hash": "6f15ef7771befed4591948b30d9325ae",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Shadow/Props/decor_shadow_apt_window.png": {
+    "mtime": 1795878153.3015761,
+    "seen": 1795893955.9548101,
+    "ast_hash": "ccdd670ec3b55d768f9ea5c04bbec346",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Shadow/Props/decor_shadow_mailbox.png": {
+    "mtime": 1795885306.1692896,
+    "seen": 1795893955.9548106,
+    "ast_hash": "3147c257dec3a0a951e38e56c4d774b1",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Shadow/Props/decor_shadow_picture.png": {
+    "mtime": 1795885306.1728103,
+    "seen": 1795893955.9548118,
+    "ast_hash": "799447830a3679459abfeb24200247d9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Shadow/Props/decor_shadow_plant.png": {
+    "mtime": 1795885306.1718097,
+    "seen": 1795893955.9548125,
+    "ast_hash": "7288da88945e8dc63e91a31f74a4f954",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Shadow/Props/decor_shadow_rug.png": {
+    "mtime": 1795885306.1738114,
+    "seen": 1795893955.9548132,
+    "ast_hash": "f2daf6b87ac90d82f41ad21ed9646a70",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Shadow/Props/decor_shadow_sofa.png": {
+    "mtime": 1795885306.1708028,
+    "seen": 1795893955.9548137,
+    "ast_hash": "78c48f26e60db952b634463349b7c238",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Shadow/Props/decor_shadow_table.png": {
+    "mtime": 1795885306.1718097,
+    "seen": 1795893955.9548147,
+    "ast_hash": "b737d65d1b27e3a0a59ab1af6695695a",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Shadow/Props/decor_shadow_tv.png": {
+    "mtime": 1795885306.1738114,
+    "seen": 1795893955.9548154,
+    "ast_hash": "e19bf461f2280c4c4777654dd150fcc7",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Shadow/Terraine/tile_shadow_apt_floor.png": {
+    "mtime": 1795878153.3015761,
+    "seen": 1795893955.954816,
+    "ast_hash": "d1ad61d2bf922746cfabba1ed71a959d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Shadow/Terraine/tile_shadow_apt_frame.png": {
+    "mtime": 1795878153.3000565,
+    "seen": 1795893955.9548168,
+    "ast_hash": "94c8297db546c6778f2818dc98b08c44",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Shadow/Terraine/tile_shadow_apt_roof.png": {
+    "mtime": 1795878153.3000565,
+    "seen": 1795893955.9548175,
+    "ast_hash": "0f41e65bf1b15afb4b62dce9285536f0",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Shadow/Terraine/tile_shadow_apt_wall.png": {
+    "mtime": 1795878153.2985513,
+    "seen": 1795893955.9548182,
+    "ast_hash": "de9b32f548bac3840e16e6e1b409580e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Backgrounds/Levels/Light/bg_light_far.png": {
+    "mtime": 1795825906.363765,
+    "seen": 1795893955.9548187,
+    "ast_hash": "5c961def55f271c5e48ffab2d4570af7",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Backgrounds/Levels/Light/bg_light_mid.png": {
+    "mtime": 1795825906.3778348,
+    "seen": 1795893955.9548197,
+    "ast_hash": "beebcce7878fbf392af0cf5e78d19fae",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Backgrounds/Levels/Light/bg_light_sky.png": {
+    "mtime": 1795825906.3492594,
+    "seen": 1795893955.9548204,
+    "ast_hash": "425d069cb5410f55fa1a3f469190976e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Backgrounds/Levels/Shadow/bg_shadow_far.png": {
+    "mtime": 1795825906.423695,
+    "seen": 1795893955.954821,
+    "ast_hash": "ae5747a83e885734941f13b10c99ba52",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Backgrounds/Levels/Shadow/bg_shadow_mid.png": {
+    "mtime": 1795825906.4525778,
+    "seen": 1795893955.9548218,
+    "ast_hash": "b9f84ecd7243f55666045fb797cc7283",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Backgrounds/Levels/Shadow/bg_shadow_sky.png": {
+    "mtime": 1795825906.3931298,
+    "seen": 1795893955.9548225,
+    "ast_hash": "c1ee1fa78f63e5cfe17e302ad47b8642",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Backgrounds/Menu/fog.png": {
+    "mtime": 1795822656.8245194,
+    "seen": 1795893955.9548235,
+    "ast_hash": "ee1bde7cba80de9d84318d21ebe0b87b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Backgrounds/Menu/menu_far.png": {
+    "mtime": 1795822656.708476,
+    "seen": 1795893955.9548242,
+    "ast_hash": "04589e431c03f9749cfe0d040f740721",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Backgrounds/Menu/menu_front.png": {
+    "mtime": 1795822656.727797,
+    "seen": 1795893955.9548247,
+    "ast_hash": "266050c4b174c46005e43fca2eeded1d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Backgrounds/Menu/menu_mid.png": {
+    "mtime": 1795822656.7182095,
+    "seen": 1795893955.9548254,
+    "ast_hash": "8b3ca12426eaca778d98de7b0236a3f5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Backgrounds/Menu/menu_sky.png": {
+    "mtime": 1795822656.691342,
+    "seen": 1795893955.9548264,
+    "ast_hash": "11bb95a550ad3c07e12ca22ee6e086df",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Light/decor_light_cable.png": {
+    "mtime": 1795825906.518594,
+    "seen": 1795893955.9548268,
+    "ast_hash": "34eb972462c21321bb5f1e4917555f53",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Light/decor_light_growth.png": {
+    "mtime": 1795825906.518594,
+    "seen": 1795893955.9548278,
+    "ast_hash": "d0a2b59aaac9246e1513becfcd380581",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Light/decor_light_lamp.png": {
+    "mtime": 1795825906.5201054,
+    "seen": 1795893955.9548283,
+    "ast_hash": "ac856fd5d39156c71e9f5ecb8a950748",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Light/item_heart.png": {
+    "mtime": 1795826570.2413964,
+    "seen": 1795893955.954829,
+    "ast_hash": "61cad057e785431cf89164621968dd21",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Light/item_key.png": {
+    "mtime": 1795826570.239908,
+    "seen": 1795893955.95483,
+    "ast_hash": "20d53236e287fd151ccbead264067868",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Light/item_light_checkpoint.png": {
+    "mtime": 1795826570.239908,
+    "seen": 1795893955.9548306,
+    "ast_hash": "5b380e0dd364d81f0b0f8a12e6ec4709",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Light/item_light_crate.png": {
+    "mtime": 1795826570.2389014,
+    "seen": 1795893955.9548311,
+    "ast_hash": "d15836d0845678fb6fefb084caa8ed1f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Light/item_light_level_exit.png": {
+    "mtime": 1795826570.239908,
+    "seen": 1795893955.9548318,
+    "ast_hash": "a1dd77465dc5b053c2e98bf63d5720f7",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Light/item_light_plate.png": {
+    "mtime": 1795826570.238363,
+    "seen": 1795893955.9548323,
+    "ast_hash": "f667f7631392d10b9c9ec59fb73cce0f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Light/tile_light_spikes.png": {
+    "mtime": 1795825906.4530804,
+    "seen": 1795893955.9548333,
+    "ast_hash": "79be7639ff8d2970935a400de2153551",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Shadow/decor_shadow_cable.png": {
+    "mtime": 1795825906.522112,
+    "seen": 1795893955.954834,
+    "ast_hash": "28e0344bd91f7347c8953d11a91d58e6",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Shadow/decor_shadow_growth.png": {
+    "mtime": 1795825906.5211112,
+    "seen": 1795893955.9548347,
+    "ast_hash": "084765364d9cb6e250a921f9de42305f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Shadow/decor_shadow_lamp.png": {
+    "mtime": 1795825906.5226197,
+    "seen": 1795893955.9548354,
+    "ast_hash": "543f9e5d3c41bbccf0b75541c7ebfb68",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Shadow/item_shadow_checkpoint.png": {
+    "mtime": 1795826570.239908,
+    "seen": 1795893955.9548361,
+    "ast_hash": "d2d2904dcb6f346a5846ab9dca75d571",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Shadow/item_shadow_crate.png": {
+    "mtime": 1795826570.2389014,
+    "seen": 1795893955.9548368,
+    "ast_hash": "f28ba68275f2ebf16166193c70e9e74f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Shadow/item_shadow_level_exit.png": {
+    "mtime": 1795826570.239908,
+    "seen": 1795893955.9548376,
+    "ast_hash": "83bebae2dcdbc4430f0983051fc44eb0",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Shadow/item_shadow_plate.png": {
+    "mtime": 1795826570.2389014,
+    "seen": 1795893955.9548383,
+    "ast_hash": "ddeca03fb20676cec6bc33de2be65fbc",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Shadow/tile_shadow_spikes.png": {
+    "mtime": 1795825906.4545846,
+    "seen": 1795893955.954839,
+    "ast_hash": "e131117a440d6f9229834c6b3dcc4a0d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Hospital/Light/Props/decor_light_bed.png": {
+    "mtime": 1795825906.6185708,
+    "seen": 1795893955.9548397,
+    "ast_hash": "7edae9d21431b43819b7c89cf296f7ee",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Hospital/Light/Props/decor_light_cross.png": {
+    "mtime": 1795825906.6203182,
+    "seen": 1795893955.9548407,
+    "ast_hash": "cea63c66467a063e3c9ae0e9e62fa42e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Hospital/Light/Props/decor_light_drip_stand.png": {
+    "mtime": 1795825906.6203182,
+    "seen": 1795893955.9548411,
+    "ast_hash": "788c6843ca0b4a7a46e9295bedc20f0f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Hospital/Light/Terraine/tile_light_hospital_platform.png": {
+    "mtime": 1795882482.5374048,
+    "seen": 1795893955.954842,
+    "ast_hash": "c95c76737f0ce958732a4718501d1650",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Hospital/Light/Terraine/tile_light_wall_hospital.png": {
+    "mtime": 1795825906.6185708,
+    "seen": 1795893955.9548426,
+    "ast_hash": "9dee2310f7dc06ddf84cb7964dd3e6de",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Hospital/Shadow/Props/decor_shadow_bed.png": {
+    "mtime": 1795825906.6203182,
+    "seen": 1795893955.9548433,
+    "ast_hash": "5dffc523343e85f9b9772257bed22ae5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Hospital/Shadow/Props/decor_shadow_cross.png": {
+    "mtime": 1795825906.6203182,
+    "seen": 1795893955.9548442,
+    "ast_hash": "cefae31cc4bcf87982567eddd3b08b20",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Hospital/Shadow/Props/decor_shadow_drip_stand.png": {
+    "mtime": 1795825906.621323,
+    "seen": 1795893955.954845,
+    "ast_hash": "d5df91248480620150d615e76194b7c0",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Hospital/Shadow/Terraine/tile_shadow_hospital_platform.png": {
+    "mtime": 1795882482.5389125,
+    "seen": 1795893955.9548457,
+    "ast_hash": "8d55278228d4edfc03670e453e16919b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Hospital/Shadow/Terraine/tile_shadow_wall_hospital.png": {
+    "mtime": 1795825906.6185708,
+    "seen": 1795893955.9548464,
+    "ast_hash": "0fb6b95609af15c3e6887d0656948952",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Props/decor_light_bench.png": {
+    "mtime": 1795825906.6225336,
+    "seen": 1795893955.9548469,
+    "ast_hash": "b1aeb512bb980fe19f1d929fd32589ad",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Props/decor_light_bin.png": {
+    "mtime": 1795883547.5893953,
+    "seen": 1795893955.954848,
+    "ast_hash": "977844f3336bdf66957a56f91ada25af",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Props/decor_light_exit_sign.png": {
+    "mtime": 1795883547.5898995,
+    "seen": 1795893955.9548485,
+    "ast_hash": "a1074999f19d74a45919ff8d8ef1aff6",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Props/decor_light_metro_canopy.png": {
+    "mtime": 1795883547.5792353,
+    "seen": 1795893955.9548492,
+    "ast_hash": "e6859b482df413e400588a0e54e98efe",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Props/decor_light_metro_stairs.png": {
+    "mtime": 1795883547.584278,
+    "seen": 1795893955.95485,
+    "ast_hash": "67fe75c4b816e8ede0e2e882bd2948fd",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Props/decor_light_pillar_tall.png": {
+    "mtime": 1795883662.285276,
+    "seen": 1795893955.954851,
+    "ast_hash": "f1c1d8336f13847ed3b46d65fd0c3547",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Props/decor_light_poster.png": {
+    "mtime": 1795825906.6225336,
+    "seen": 1795893955.9548514,
+    "ast_hash": "285508fe4e46e2c9e743bbf84ae9b23c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Props/decor_light_rail.png": {
+    "mtime": 1795825906.6261191,
+    "seen": 1795893955.954852,
+    "ast_hash": "72462493fdb75ff2ca5226fd0a1c017f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Props/decor_light_route_map.png": {
+    "mtime": 1795883547.5883954,
+    "seen": 1795893955.9548528,
+    "ast_hash": "137c92df01b3897a1ea8dcead13c40c4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Props/decor_light_ticket_machine.png": {
+    "mtime": 1795883547.5856123,
+    "seen": 1795893955.9548533,
+    "ast_hash": "a8d63902b11af001a1c69ec976ed780c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Props/decor_light_train.png": {
+    "mtime": 1795825906.6251092,
+    "seen": 1795893955.9548545,
+    "ast_hash": "6fd2ef8a3e447aca3c538bdae8d32cd2",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Terraine/tile_light_metro_platform.png": {
+    "mtime": 1795882482.5419614,
+    "seen": 1795893955.954855,
+    "ast_hash": "6d8afe82170311ec862d338c8871b2d5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Light/Terraine/tile_light_wall_metro.png": {
+    "mtime": 1795825906.621323,
+    "seen": 1795893955.9548557,
+    "ast_hash": "d1af808b20cb63ab6b62eb7639089dac",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Shadow/Props/decor_shadow_bench.png": {
+    "mtime": 1795825906.6225336,
+    "seen": 1795893955.9548564,
+    "ast_hash": "3a510642c1e22cec32b9fd65ded1c144",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Shadow/Props/decor_shadow_bin.png": {
+    "mtime": 1795883547.5893953,
+    "seen": 1795893955.954857,
+    "ast_hash": "7aa2ee5f4a7a410c681c3fb8f3aa9548",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Shadow/Props/decor_shadow_exit_sign.png": {
+    "mtime": 1795883547.5909414,
+    "seen": 1795893955.954858,
+    "ast_hash": "b6c97f5261562104f910651f84e7bdeb",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Shadow/Props/decor_shadow_pillar_tall.png": {
+    "mtime": 1795883662.2908354,
+    "seen": 1795893955.9548588,
+    "ast_hash": "ef2baeb9c77565b808ed20e447b767ff",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Shadow/Props/decor_shadow_poster.png": {
+    "mtime": 1795825906.6240604,
+    "seen": 1795893955.9548595,
+    "ast_hash": "e9ac5774945db728bc28afa4c295d1cc",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Shadow/Props/decor_shadow_rail.png": {
+    "mtime": 1795825906.6271148,
+    "seen": 1795893955.95486,
+    "ast_hash": "1a1cc5345935d86e52ef840b69ecaa84",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Shadow/Props/decor_shadow_route_map.png": {
+    "mtime": 1795883547.5883954,
+    "seen": 1795893955.9548607,
+    "ast_hash": "444e47ab7edfc4919cdab5930f04d32e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Shadow/Props/decor_shadow_ticket_machine.png": {
+    "mtime": 1795883547.5868466,
+    "seen": 1795893955.9548616,
+    "ast_hash": "701b2a662745bdcd59ea762353f63fc1",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Shadow/Props/decor_shadow_train.png": {
+    "mtime": 1795825906.6261191,
+    "seen": 1795893955.954862,
+    "ast_hash": "220fab644448825f4cedf7726dc9b342",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Shadow/Terraine/tile_shadow_metro_platform.png": {
+    "mtime": 1795882482.5422626,
+    "seen": 1795893955.954863,
+    "ast_hash": "c7082cf1d2271a209dfca0b7cefec140",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Metro/Shadow/Terraine/tile_shadow_wall_metro.png": {
+    "mtime": 1795825906.621323,
+    "seen": 1795893955.9548638,
+    "ast_hash": "efead9b2858f8178b510eb0cd4f03861",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/Light/Props/decor_light_chalkboard.png": {
+    "mtime": 1795825906.61657,
+    "seen": 1795893955.9548645,
+    "ast_hash": "6022b1180a0f6ff99d09442afc2822ac",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/Light/Props/decor_light_clock.png": {
+    "mtime": 1795825906.6185708,
+    "seen": 1795893955.9548655,
+    "ast_hash": "967954ce47c8a2862a5a3818ebfe566c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/Light/Props/decor_light_desk.png": {
+    "mtime": 1795825906.6175694,
+    "seen": 1795893955.954866,
+    "ast_hash": "148d3e08c8a3d291923acd1173f11bd5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/Light/Terraine/tile_light_school_platform.png": {
+    "mtime": 1795882482.5447924,
+    "seen": 1795893955.9548666,
+    "ast_hash": "6ae944ed9eec3202e3bcaac612a85608",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/Light/Terraine/tile_light_wall_school.png": {
+    "mtime": 1795825906.61657,
+    "seen": 1795893955.9548671,
+    "ast_hash": "b903f7e53cf7e86e6b4fc1b47426cabe",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/Shadow/Props/decor_shadow_chalkboard.png": {
+    "mtime": 1795825906.6175694,
+    "seen": 1795893955.954868,
+    "ast_hash": "046a0f9963754b06245e924cf06be2e6",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/Shadow/Props/decor_shadow_clock.png": {
+    "mtime": 1795825906.6185708,
+    "seen": 1795893955.9548688,
+    "ast_hash": "638ad8b25dfd963bab7cd1268808ac48",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/Shadow/Props/decor_shadow_desk.png": {
+    "mtime": 1795825906.6175694,
+    "seen": 1795893955.9548693,
+    "ast_hash": "56faa7e9cc51603dd7c18c0d8d2bb20a",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/Shadow/Terraine/tile_shadow_school_platform.png": {
+    "mtime": 1795882482.5453193,
+    "seen": 1795893955.95487,
+    "ast_hash": "96d9b1fa6eb8b1ea99794dfc80727733",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/Shadow/Terraine/tile_shadow_wall_school.png": {
+    "mtime": 1795825906.61657,
+    "seen": 1795893955.9548707,
+    "ast_hash": "f57f97ad98e233bdf609df31b7c6e1b9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Sewer/Light/Props/decor_light_drain.png": {
+    "mtime": 1795825906.6286201,
+    "seen": 1795893955.9548712,
+    "ast_hash": "c5746b0f81e17cbe6ffbc4f6ec551d35",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Sewer/Light/Props/decor_light_ladder.png": {
+    "mtime": 1795825906.6301248,
+    "seen": 1795893955.9548724,
+    "ast_hash": "61b0ee3b811cb0f8e5291066014a0eef",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Sewer/Light/Props/decor_light_pipe.png": {
+    "mtime": 1795825906.6286201,
+    "seen": 1795893955.954873,
+    "ast_hash": "cfcff560365ad86ea9c781a9a58667f4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Sewer/Light/Props/decor_light_water.png": {
+    "mtime": 1795825906.6301248,
+    "seen": 1795893955.9548736,
+    "ast_hash": "ba28b782b2381412598fa18ee6d72826",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Sewer/Light/Terraine/tile_light_sewer_platform.png": {
+    "mtime": 1795882482.5478487,
+    "seen": 1795893955.9548743,
+    "ast_hash": "6486c2d991b2db600c124062c583e15d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Sewer/Light/Terraine/tile_light_wall_sewer.png": {
+    "mtime": 1795825906.6271148,
+    "seen": 1795893955.954875,
+    "ast_hash": "12882b2a64c651bf301696b5e24f304d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Sewer/Shadow/Props/decor_shadow_drain.png": {
+    "mtime": 1795825906.6301248,
+    "seen": 1795893955.9548757,
+    "ast_hash": "3bf668ef8d984d2a48df71e1f77f950e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Sewer/Shadow/Props/decor_shadow_ladder.png": {
+    "mtime": 1795825906.6301248,
+    "seen": 1795893955.9548764,
+    "ast_hash": "3d24e057e6c3a84c52b0e22bce49622b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Sewer/Shadow/Props/decor_shadow_pipe.png": {
+    "mtime": 1795825906.6286201,
+    "seen": 1795893955.9548771,
+    "ast_hash": "871c09a1674ec03c72de80d1f5d083c5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Sewer/Shadow/Props/decor_shadow_water.png": {
+    "mtime": 1795825906.6301248,
+    "seen": 1795893955.9548779,
+    "ast_hash": "3084fde8fec18b5266b5eec7099cd321",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Sewer/Shadow/Terraine/tile_shadow_sewer_platform.png": {
+    "mtime": 1795882482.5488503,
+    "seen": 1795893955.9548788,
+    "ast_hash": "415fa9bef1ecec911ddb08beba8737e5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Sewer/Shadow/Terraine/tile_shadow_wall_sewer.png": {
+    "mtime": 1795825906.6281145,
+    "seen": 1795893955.9548795,
+    "ast_hash": "fd8282c2d9be05c94f3338f0dd310813",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Light/Props/decor_light_shelf.png": {
+    "mtime": 1795825906.6140637,
+    "seen": 1795893955.95488,
+    "ast_hash": "c4a6544dc7317b6fa9dd91b50fceb102",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Light/Props/decor_light_sign.png": {
+    "mtime": 1795825906.6155653,
+    "seen": 1795893955.9548807,
+    "ast_hash": "e6107481d58159194744cdc467144075",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Light/Props/decor_light_vending.png": {
+    "mtime": 1795825906.6155653,
+    "seen": 1795893955.9548814,
+    "ast_hash": "d7edc9954ea7d5639590335e1fdb5f20",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Light/Terraine/tile_light_shop_platform.png": {
+    "mtime": 1795882482.549858,
+    "seen": 1795893955.9548824,
+    "ast_hash": "483feea6ecd95d59a68eb07bb537a7bb",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Light/Terraine/tile_light_wall_shop.png": {
+    "mtime": 1795825906.6140637,
+    "seen": 1795893955.954883,
+    "ast_hash": "fb8ec8c711acb91d2303a0349b2fdf92",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shadow/Props/decor_shadow_shelf.png": {
+    "mtime": 1795825906.6150622,
+    "seen": 1795893955.954884,
+    "ast_hash": "e1efff264c0d9655bb6afdc96f40b3e2",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shadow/Props/decor_shadow_sign.png": {
+    "mtime": 1795825906.6155653,
+    "seen": 1795893955.9548848,
+    "ast_hash": "b95e567d7f9f67bbcde2ed950dcbb339",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shadow/Props/decor_shadow_vending.png": {
+    "mtime": 1795825906.6155653,
+    "seen": 1795893955.9548855,
+    "ast_hash": "d9bff17dc2313b49ee1e31d6663313e8",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shadow/Terraine/tile_shadow_shop_platform.png": {
+    "mtime": 1795882482.5508673,
+    "seen": 1795893955.9548862,
+    "ast_hash": "a2848cc4950ad77f8bee78dbdaef6b63",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shadow/Terraine/tile_shadow_wall_shop.png": {
+    "mtime": 1795825906.6140637,
+    "seen": 1795893955.954887,
+    "ast_hash": "c8daa33a31107cc0c439994df8dde8cd",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Props/decor_light_bus_stop.png": {
+    "mtime": 1795885306.1642106,
+    "seen": 1795893955.9548876,
+    "ast_hash": "1a4fcb24c05e4b3b75ab86530ceaa081",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Props/decor_light_bush.png": {
+    "mtime": 1795885306.167253,
+    "seen": 1795893955.9548883,
+    "ast_hash": "55cad804e5d3b8641385d8dc9835f433",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Props/decor_light_car.png": {
+    "mtime": 1795885306.1630404,
+    "seen": 1795893955.9548893,
+    "ast_hash": "b164c5dfe6237ec754b114b0a2bc48d5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Props/decor_light_fence.png": {
+    "mtime": 1795885306.1657145,
+    "seen": 1795893955.9548898,
+    "ast_hash": "764e7b444ef6d3933c073c119941731f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Props/decor_light_hydrant.png": {
+    "mtime": 1795885306.1677718,
+    "seen": 1795893955.9548907,
+    "ast_hash": "e5d0a9c2384165543a46e6488beb6a6e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Props/decor_light_street_lamp.png": {
+    "mtime": 1795885306.1593893,
+    "seen": 1795893955.9548914,
+    "ast_hash": "c1700a9153b2e06620032bf403dd7c99",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Props/decor_light_tree.png": {
+    "mtime": 1795885306.1609192,
+    "seen": 1795893955.9548924,
+    "ast_hash": "99739ed7448a336a1fb375b52e99f259",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Terraine/tile_light_fill.png": {
+    "mtime": 1795825906.4530804,
+    "seen": 1795893955.954893,
+    "ast_hash": "4759e67bc84d2bbdc61a25d10b6bb79a",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Terraine/tile_light_platform.png": {
+    "mtime": 1795825906.4530804,
+    "seen": 1795893955.9548938,
+    "ast_hash": "f14d4b4be3b0e8c41510321d454895f0",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Terraine/tile_light_soil.png": {
+    "mtime": 1795825906.6311302,
+    "seen": 1795893955.9548945,
+    "ast_hash": "f3795f2dff20ef61876cf50924ced882",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Terraine/tile_light_soil_platform.png": {
+    "mtime": 1795882482.5528636,
+    "seen": 1795893955.9548953,
+    "ast_hash": "8fe23cb697edfa41fb36a78d9105a646",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Terraine/tile_light_soil_top.png": {
+    "mtime": 1795881402.156011,
+    "seen": 1795893955.954896,
+    "ast_hash": "fe26151bcc78199da4e36341c85b6a8e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Terraine/tile_light_top.png": {
+    "mtime": 1795825906.4530804,
+    "seen": 1795893955.9548967,
+    "ast_hash": "8a1a4c706191d3ca8745ba23dbc491f4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Light/Terraine/tile_light_wall.png": {
+    "mtime": 1795825906.5180614,
+    "seen": 1795893955.9548974,
+    "ast_hash": "12c3712cb60da44cbf88998065a4b7c2",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Props/decor_shadow_bus_stop.png": {
+    "mtime": 1795885306.1657145,
+    "seen": 1795893955.954898,
+    "ast_hash": "ca553f9f5c7e4bbd54991348723d2256",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Props/decor_shadow_bush.png": {
+    "mtime": 1795885306.1677718,
+    "seen": 1795893955.9548993,
+    "ast_hash": "878c44e43b72987c667f28caa9d82bdc",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Props/decor_shadow_car.png": {
+    "mtime": 1795885306.1642106,
+    "seen": 1795893955.9549,
+    "ast_hash": "b909f66e16d9f1fcf4b0d83e560257c5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Props/decor_shadow_fence.png": {
+    "mtime": 1795885306.1657145,
+    "seen": 1795893955.9549007,
+    "ast_hash": "ccc1761f93e7112de45d88a2d3a00916",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Props/decor_shadow_hydrant.png": {
+    "mtime": 1795885306.1677718,
+    "seen": 1795893955.9549015,
+    "ast_hash": "83eb8046961fbaf72bea01dae51c36cb",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Props/decor_shadow_street_lamp.png": {
+    "mtime": 1795885306.1593893,
+    "seen": 1795893955.9549022,
+    "ast_hash": "3f2742ac90496879d9b4e26d1784aa4e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Props/decor_shadow_tree.png": {
+    "mtime": 1795885306.1620343,
+    "seen": 1795893955.9549031,
+    "ast_hash": "179e3c1c0bf788cd840d51c126c59afc",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Terraine/tile_shadow_fill.png": {
+    "mtime": 1795825906.4530804,
+    "seen": 1795893955.9549038,
+    "ast_hash": "8c111e8f43fc9cfc8332425b7c88b053",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Terraine/tile_shadow_platform.png": {
+    "mtime": 1795825906.4530804,
+    "seen": 1795893955.9549046,
+    "ast_hash": "f34a771e2c0e618b0dd4803f8fe5aa71",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Terraine/tile_shadow_soil.png": {
+    "mtime": 1795825906.6311302,
+    "seen": 1795893955.9549053,
+    "ast_hash": "4b1b79b306199782968bb38077af40c8",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Terraine/tile_shadow_soil_platform.png": {
+    "mtime": 1795882482.554887,
+    "seen": 1795893955.9549062,
+    "ast_hash": "d5ac679a4187f1ac069cb5df6b670b42",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Terraine/tile_shadow_soil_top.png": {
+    "mtime": 1795881402.1610706,
+    "seen": 1795893955.9549108,
+    "ast_hash": "4c1a6927b2d9e5f753a876a46189a918",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Terraine/tile_shadow_top.png": {
+    "mtime": 1795825906.4530804,
+    "seen": 1795893955.9549115,
+    "ast_hash": "8f4be8eab0b33c69e995dbadd10c2f23",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Street/Shadow/Terraine/tile_shadow_wall.png": {
+    "mtime": 1795825906.5201054,
+    "seen": 1795893955.9549122,
+    "ast_hash": "14ce65cee2b272bdbc0ae472b013cc21",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Roof/decor_light_balcony_rail.png": {
+    "mtime": 1795897915.1802,
+    "seen": 1795900196.4244077,
+    "ast_hash": "1c1d6a3e6ef42a4d817baaac61c08a92",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Roof/decor_light_cushions.png": {
+    "mtime": 1795897915.204566,
+    "seen": 1795900196.424409,
+    "ast_hash": "e0d239e91882c23bdb840d471b37ec16",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Roof/decor_light_satellite_dish.png": {
+    "mtime": 1795897969.4892504,
+    "seen": 1795900196.4244096,
+    "ast_hash": "f03e84c949148e34e8759166ce2e78e2",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Roof/decor_shadow_balcony_rail.png": {
+    "mtime": 1795897915.180708,
+    "seen": 1795900196.42441,
+    "ast_hash": "3f8d5243f39497f871785578d44e1463",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Roof/decor_shadow_cushions.png": {
+    "mtime": 1795897915.206578,
+    "seen": 1795900196.4244108,
+    "ast_hash": "8fba2f818b87676b95ea20d5536a4e6a",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Apartment/Roof/decor_shadow_satellite_dish.png": {
+    "mtime": 1795897969.4907565,
+    "seen": 1795900196.4244113,
+    "ast_hash": "913ef4ee6eb4bb2fd9d490eed3e483ed",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Interactables/MemorySpot.cs": {
+    "mtime": 1795900312.315773,
+    "seen": 1795901282.2316365,
+    "ast_hash": "4c78bda8bb1fbcfc90731ffffa82c9ac",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/MemoryDisplay.cs": {
+    "mtime": 1795900350.4788103,
+    "seen": 1795901282.2316592,
+    "ast_hash": "c177d0349aa0ffcd0f8ff85e92154301",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Enemies/FollowerEnemy.cs": {
+    "mtime": 1795992255.8477008,
+    "seen": 1795994381.645762,
+    "ast_hash": "1b2c1b619122be6705d39b8a4c9dbf9b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Blockade/anim_light_hatch_0.png": {
+    "mtime": 1795943781.0859993,
+    "seen": 1795991926.3208647,
+    "ast_hash": "c7b5e06da8ee807c081aa7b0e7abb95b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Blockade/anim_light_hatch_1.png": {
+    "mtime": 1795943781.0998626,
+    "seen": 1795991926.3208659,
+    "ast_hash": "cfcc9b84d08940adbee04d715cbb98f7",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Blockade/anim_light_hatch_2.png": {
+    "mtime": 1795943781.1067393,
+    "seen": 1795991926.320867,
+    "ast_hash": "b302c3fe4e6185301eef78008a0f240b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Blockade/anim_light_hatch_3.png": {
+    "mtime": 1795943781.1107755,
+    "seen": 1795991926.320868,
+    "ast_hash": "5e7030036da87f2f4c7dd4341f2e659a",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Blockade/anim_light_hatch_4.png": {
+    "mtime": 1795943781.1138594,
+    "seen": 1795991926.3208692,
+    "ast_hash": "e9927e17b9232ba309c19b4f101cbbc3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Blockade/anim_shadow_hatch_0.png": {
+    "mtime": 1795943781.0963233,
+    "seen": 1795991926.32087,
+    "ast_hash": "6268d5b3332bc70f15c87863dae8d8f2",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Blockade/anim_shadow_hatch_1.png": {
+    "mtime": 1795943781.1032221,
+    "seen": 1795991926.3208704,
+    "ast_hash": "85a0d913025b39c8003e11beaddc4fd3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Blockade/anim_shadow_hatch_2.png": {
+    "mtime": 1795943781.1082547,
+    "seen": 1795991926.320871,
+    "ast_hash": "1c33e354607a7d41594f9866cd55d282",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Blockade/anim_shadow_hatch_3.png": {
+    "mtime": 1795943781.1113148,
+    "seen": 1795991926.3208718,
+    "ast_hash": "1ff919faf2351bdbb7534b7ee20e563d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Blockade/anim_shadow_hatch_4.png": {
+    "mtime": 1795943781.1138594,
+    "seen": 1795991926.3208728,
+    "ast_hash": "85f9526f2e2d9ad5ac70afc735eba87d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Blockade/decor_light_road_works.png": {
+    "mtime": 1795943781.1234143,
+    "seen": 1795991926.3208733,
+    "ast_hash": "1b875150735b1fff0119ac63e7d1c6d5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/anim_shadow_eater_walk_0.png": {
+    "mtime": 1795982407.2617092,
+    "seen": 1795991926.3209083,
+    "ast_hash": "39efdc0adbd393bc92677ea4939bc31b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/anim_shadow_eater_walk_1.png": {
+    "mtime": 1795982407.2977247,
+    "seen": 1795991926.320909,
+    "ast_hash": "0dcdc701119c458599325319656a08de",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/anim_shadow_eater_walk_2.png": {
+    "mtime": 1795982407.3334513,
+    "seen": 1795991926.3209097,
+    "ast_hash": "1bcf9e4cae88475ec31713fcd708d49d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Enemies/Shadow/anim_shadow_eater_walk_3.png": {
+    "mtime": 1795982407.372316,
+    "seen": 1795991926.3209107,
+    "ast_hash": "1932b88026d83aea13865193285e0548",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Water/anim_light_water_0.png": {
+    "mtime": 1795944999.539133,
+    "seen": 1795991926.3209753,
+    "ast_hash": "73ea97384a4c9debc5e00b955d07c4ae",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Water/anim_light_water_1.png": {
+    "mtime": 1795944999.5416412,
+    "seen": 1795991926.320976,
+    "ast_hash": "7a219f18872d156478642e3887fbca91",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Water/anim_light_water_2.png": {
+    "mtime": 1795944999.5431435,
+    "seen": 1795991926.320977,
+    "ast_hash": "81d43cd5f5a82dd98df4b318708bd163",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Water/anim_light_water_3.png": {
+    "mtime": 1795944999.5446475,
+    "seen": 1795991926.3209777,
+    "ast_hash": "f2db84f708a2e696fd3d7056492d8525",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Water/anim_shadow_water_0.png": {
+    "mtime": 1795944999.545652,
+    "seen": 1795991926.3209782,
+    "ast_hash": "3270ed1f978c566c64cfa038802a21f3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Water/anim_shadow_water_1.png": {
+    "mtime": 1795944999.5476515,
+    "seen": 1795991926.3209789,
+    "ast_hash": "4eb840df8af2c74f39d7d1033068d589",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Water/anim_shadow_water_2.png": {
+    "mtime": 1795944999.5481553,
+    "seen": 1795991926.3209796,
+    "ast_hash": "23c24a18b8ecbbd8c726a350ed9262b3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Water/anim_shadow_water_3.png": {
+    "mtime": 1795944999.5506616,
+    "seen": 1795991926.3209805,
+    "ast_hash": "503ac3bbe435b6dbf87f6b821d8ba503",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/decor_light_cinema_screen.png": {
+    "mtime": 1795907211.717553,
+    "seen": 1795991926.32102,
+    "ast_hash": "182b9d2e1ce76baeb9e751d7c399be53",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/decor_light_cinema_sign.png": {
+    "mtime": 1795907211.721228,
+    "seen": 1795991926.3210206,
+    "ast_hash": "e0c065ad593b173063ba03f5403cb805",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/decor_light_film_poster.png": {
+    "mtime": 1795907211.7196984,
+    "seen": 1795991926.3210216,
+    "ast_hash": "cfadcc973a8345f7adc8d54791bd1a79",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/decor_light_popcorn.png": {
+    "mtime": 1795907211.722818,
+    "seen": 1795991926.3210256,
+    "ast_hash": "c713f27003bc1944b5c33a91f07af5b4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/decor_light_projector.png": {
+    "mtime": 1795907211.7238243,
+    "seen": 1795991926.3210266,
+    "ast_hash": "e73c2f23f1724e1b258469b3d284b65b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/decor_light_seats.png": {
+    "mtime": 1795907211.7196984,
+    "seen": 1795991926.3210273,
+    "ast_hash": "734f4951c975e0ab3c9cdeba67b2ef8f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/decor_shadow_cinema_screen.png": {
+    "mtime": 1795907211.718551,
+    "seen": 1795991926.321028,
+    "ast_hash": "bc3a9120d5f59e2f841710ae2375288c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/decor_shadow_cinema_sign.png": {
+    "mtime": 1795907211.722818,
+    "seen": 1795991926.3210287,
+    "ast_hash": "c7c48981e19fcb52f63669b5964c144f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/decor_shadow_film_poster.png": {
+    "mtime": 1795907211.7196984,
+    "seen": 1795991926.3210294,
+    "ast_hash": "49dc9727a5652e6386a8068d747b2713",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/decor_shadow_popcorn.png": {
+    "mtime": 1795907211.722818,
+    "seen": 1795991926.32103,
+    "ast_hash": "69631269e1ef6ddbd01a168f54c0a2db",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/decor_shadow_projector.png": {
+    "mtime": 1795907211.724328,
+    "seen": 1795991926.321031,
+    "ast_hash": "197431c6d77a702489f411020259546b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/decor_shadow_seats.png": {
+    "mtime": 1795907211.7196984,
+    "seen": 1795991926.321032,
+    "ast_hash": "62fda953915adfa225721bece98c566c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/tile_light_cinema_floor.png": {
+    "mtime": 1795907211.7155445,
+    "seen": 1795991926.3210328,
+    "ast_hash": "c0514a5f1fa70f5b0bd3c1269b3dbef2",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/tile_light_cinema_frame.png": {
+    "mtime": 1795907211.7128522,
+    "seen": 1795991926.3210332,
+    "ast_hash": "778fac3ced11b6625790dbe0c7032987",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/tile_light_cinema_roof.png": {
+    "mtime": 1795907211.713859,
+    "seen": 1795991926.321034,
+    "ast_hash": "36d2f5d412a90ce6dffbb06332b4a93f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/tile_light_cinema_wall.png": {
+    "mtime": 1795907211.7118478,
+    "seen": 1795991926.3210347,
+    "ast_hash": "dea82f84d5d452d0db88d096b768a539",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/tile_shadow_cinema_floor.png": {
+    "mtime": 1795907211.7165504,
+    "seen": 1795991926.3210356,
+    "ast_hash": "1f60f8d821b26d5df9a70bb7faab6490",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/tile_shadow_cinema_frame.png": {
+    "mtime": 1795907211.7128522,
+    "seen": 1795991926.3210363,
+    "ast_hash": "bf3d4be3ee472b6905398aefe3e7791f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/tile_shadow_cinema_roof.png": {
+    "mtime": 1795907211.713859,
+    "seen": 1795991926.321037,
+    "ast_hash": "1056991ee8331aabc6b6d455c4f4321c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Cinema/tile_shadow_cinema_wall.png": {
+    "mtime": 1795907211.7128522,
+    "seen": 1795991926.321038,
+    "ast_hash": "b6f05ef083b0e42f9acda31d59834b36",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Entrances/anim_light_shopdoor_0.png": {
+    "mtime": 1795910587.7387552,
+    "seen": 1795991926.3210552,
+    "ast_hash": "f41d7583452c7d6c966edd47940aac96",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Entrances/anim_light_shopdoor_1.png": {
+    "mtime": 1795910587.7452629,
+    "seen": 1795991926.3210564,
+    "ast_hash": "e449bfaf234db2d99c0c4f39d8d3ad14",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Entrances/anim_light_shopdoor_2.png": {
+    "mtime": 1795910587.7525363,
+    "seen": 1795991926.321057,
+    "ast_hash": "3226519e7dad8c0d647544bc98efaed5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Entrances/anim_light_shopdoor_3.png": {
+    "mtime": 1795910587.758176,
+    "seen": 1795991926.3210578,
+    "ast_hash": "f23e4c0922a4eedb8325692d698575a0",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Entrances/anim_light_shopdoor_4.png": {
+    "mtime": 1795910587.7632823,
+    "seen": 1795991926.3210585,
+    "ast_hash": "8a7a39a183376243b360bb4efae17ee5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Entrances/anim_shadow_shopdoor_0.png": {
+    "mtime": 1795910587.7417479,
+    "seen": 1795991926.3210592,
+    "ast_hash": "80b7ee676df3491c7557ac339c9c013c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Entrances/anim_shadow_shopdoor_1.png": {
+    "mtime": 1795910587.7483222,
+    "seen": 1795991926.32106,
+    "ast_hash": "f1fee17bb76523d5d7de6cef75e19535",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Entrances/anim_shadow_shopdoor_2.png": {
+    "mtime": 1795910587.754563,
+    "seen": 1795991926.3210607,
+    "ast_hash": "ce5d6d6a8efc30532424346c71469b8d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Entrances/anim_shadow_shopdoor_3.png": {
+    "mtime": 1795910587.7611756,
+    "seen": 1795991926.3210611,
+    "ast_hash": "956b59cbadec9e3ce482c58ba3951711",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Entrances/anim_shadow_shopdoor_4.png": {
+    "mtime": 1795910587.765808,
+    "seen": 1795991926.3210618,
+    "ast_hash": "e7ab6517c415705652dbf9c28af4c834",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Entrances/decor_light_metro_roof_small.png": {
+    "mtime": 1795910587.77289,
+    "seen": 1795991926.3210626,
+    "ast_hash": "efe2011e4ebf094dca7b9c8c027e2e2f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Entrances/decor_shadow_metro_roof_small.png": {
+    "mtime": 1795910587.7805712,
+    "seen": 1795991926.3210635,
+    "ast_hash": "75802776d04d5be2241c07cc57e40463",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shop/decor_light_counter.png": {
+    "mtime": 1795901334.8413908,
+    "seen": 1795991926.3211243,
+    "ast_hash": "f413740e812e8520c6e3c8aeb003a3e9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shop/decor_light_shop_sign.png": {
+    "mtime": 1795901334.8383696,
+    "seen": 1795991926.321125,
+    "ast_hash": "1c9ee68138d307c63d5f3949b556aa47",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shop/decor_light_shop_window.png": {
+    "mtime": 1795901334.8364236,
+    "seen": 1795991926.321126,
+    "ast_hash": "c95250b04edde03c80c07d87ebfb73c1",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shop/decor_shadow_counter.png": {
+    "mtime": 1795901334.8616536,
+    "seen": 1795991926.3211267,
+    "ast_hash": "a5ceeed24b38a98a54dd1d18e9c4bf18",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shop/decor_shadow_shop_sign.png": {
+    "mtime": 1795901334.855452,
+    "seen": 1795991926.3211274,
+    "ast_hash": "7f152e8112b4b29b3b195f4a3996b133",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shop/decor_shadow_shop_window.png": {
+    "mtime": 1795901334.8509426,
+    "seen": 1795991926.3211281,
+    "ast_hash": "e803e3f456ee494ff51649ce3b3208a3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shop/tile_light_shop_frame.png": {
+    "mtime": 1795901334.834919,
+    "seen": 1795991926.3211286,
+    "ast_hash": "837905db09f42e503dea1c9eb9ea77ee",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shop/tile_light_shop_roof.png": {
+    "mtime": 1795901334.834919,
+    "seen": 1795991926.3211296,
+    "ast_hash": "150412a715d0cd368d21e4c337315084",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shop/tile_shadow_shop_frame.png": {
+    "mtime": 1795901334.8454168,
+    "seen": 1795991926.32113,
+    "ast_hash": "e5f733f3daf7354327f424620f1fa3b1",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Shop/Shop/tile_shadow_shop_roof.png": {
+    "mtime": 1795901334.8433974,
+    "seen": 1795991926.3211308,
+    "ast_hash": "0958a22d555c7378a757c9968f652da9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Town/decor_light_bicycle.png": {
+    "mtime": 1795909235.9386175,
+    "seen": 1795991926.3211577,
+    "ast_hash": "5f3e3583896de8e1096bb6c1463fccf5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Town/decor_light_flower_pot.png": {
+    "mtime": 1795909235.9642007,
+    "seen": 1795991926.3211584,
+    "ast_hash": "a8940bdad40b9191e356ffaec4eecff3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Town/decor_light_fruit_stand.png": {
+    "mtime": 1795909235.948262,
+    "seen": 1795991926.321159,
+    "ast_hash": "110199322981401566f189fb51a301f9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Town/decor_light_phone_booth.png": {
+    "mtime": 1795909235.959918,
+    "seen": 1795991926.3211596,
+    "ast_hash": "f07d377aac6101c418b099aa320a2088",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Town/decor_light_traffic_light.png": {
+    "mtime": 1795909235.934592,
+    "seen": 1795991926.3211606,
+    "ast_hash": "8bf50144306bc42f2e12d3c331050842",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Town/decor_light_trash_bags.png": {
+    "mtime": 1795909235.9621077,
+    "seen": 1795991926.3211613,
+    "ast_hash": "7035856a526b5c382bb51c7db6d708d1",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Town/decor_shadow_bicycle.png": {
+    "mtime": 1795909235.9396174,
+    "seen": 1795991926.3211617,
+    "ast_hash": "13ff6ff4401869396bae0475cbd2fe9d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Town/decor_shadow_flower_pot.png": {
+    "mtime": 1795909235.9642007,
+    "seen": 1795991926.3211625,
+    "ast_hash": "198f6f1447de301a9f8745d483d61c66",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Town/decor_shadow_fruit_stand.png": {
+    "mtime": 1795909235.9542904,
+    "seen": 1795991926.3211632,
+    "ast_hash": "68d783fa044025e42d5c02648bf9360c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Town/decor_shadow_phone_booth.png": {
+    "mtime": 1795909235.9621077,
+    "seen": 1795991926.321164,
+    "ast_hash": "2653b8179a51b04bda17f2c238437fa4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Town/decor_shadow_traffic_light.png": {
+    "mtime": 1795909235.936097,
+    "seen": 1795991926.3211648,
+    "ast_hash": "ac7a1aec13b459075cf6d536f5f14865",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Town/decor_shadow_trash_bags.png": {
+    "mtime": 1795909235.9632022,
+    "seen": 1795991926.3211653,
+    "ast_hash": "de57fe6ff834efacb544b3866a6db436",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/decor_light_school_awning.png": {
+    "mtime": 1795992120.1258404,
+    "seen": 1795994381.646048,
+    "ast_hash": "16efedcd2b737d1113dd0a1f2bb25187",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/decor_light_school_door_closed.png": {
+    "mtime": 1795993865.7846854,
+    "seen": 1795994381.646049,
+    "ast_hash": "2b376e5a1aef2063e6be4aa6a836989d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/decor_light_school_drawing_board.png": {
+    "mtime": 1795992120.1248398,
+    "seen": 1795994381.64605,
+    "ast_hash": "07454939b319fc119b7ad473ce98ee12",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/decor_light_school_lockers.png": {
+    "mtime": 1795992120.1238348,
+    "seen": 1795994381.6460512,
+    "ast_hash": "000f6294a42fa43c6813fd09d4d9dddb",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/decor_light_school_sign.png": {
+    "mtime": 1795992120.1208155,
+    "seen": 1795994381.646052,
+    "ast_hash": "f8892c25fac4f911d855d6e5c2231f83",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/decor_light_school_window.png": {
+    "mtime": 1795994390.7022774,
+    "seen": 1796010480.9787443,
+    "ast_hash": "985d73e1c10ab94e2c7290f7c7d2f58f",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/decor_shadow_school_awning.png": {
+    "mtime": 1795992120.1258404,
+    "seen": 1795994381.646053,
+    "ast_hash": "12b1991d03d9c91bed9d2815fe410fa1",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/decor_shadow_school_door_open.png": {
+    "mtime": 1795993865.7861907,
+    "seen": 1795994381.6460538,
+    "ast_hash": "2f96c4725e2841078e3d2c41511a91b3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/decor_shadow_school_drawing_board.png": {
+    "mtime": 1795992120.1248398,
+    "seen": 1795994381.6460545,
+    "ast_hash": "e965e65f7311ad76a93bef76b314b4ca",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/decor_shadow_school_lockers.png": {
+    "mtime": 1795992120.1238348,
+    "seen": 1795994381.6460555,
+    "ast_hash": "61492274df1efe225889466c9d08686d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/decor_shadow_school_sign.png": {
+    "mtime": 1795992120.1223218,
+    "seen": 1795994381.646056,
+    "ast_hash": "f8d2f9044e90f4300273eb0f0ef49587",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/decor_shadow_school_window.png": {
+    "mtime": 1795994390.7022774,
+    "seen": 1796010480.97875,
+    "ast_hash": "44b92c0a4e7596d3f2a2b1b62ab6d8c5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/tile_light_school_floor.png": {
+    "mtime": 1795992120.118073,
+    "seen": 1795994381.6460571,
+    "ast_hash": "c2a9ac5026f537685f1f8ded1cc887ae",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/tile_light_school_frame.png": {
+    "mtime": 1795992120.0932112,
+    "seen": 1795994381.646058,
+    "ast_hash": "cc0cfc482add1e4edb85aa562de90859",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/tile_light_school_roof.png": {
+    "mtime": 1795992120.0932112,
+    "seen": 1795994381.6460588,
+    "ast_hash": "8a540c3040274055b81ef6fb12c47544",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/tile_shadow_school_floor.png": {
+    "mtime": 1795992120.118073,
+    "seen": 1795994381.6460595,
+    "ast_hash": "b1aee97b1625e60a7d4f1fa87103cecc",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/tile_shadow_school_frame.png": {
+    "mtime": 1795992120.0932112,
+    "seen": 1795994381.6460602,
+    "ast_hash": "1f28e81fd00ac64abe98a5233971b0a7",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/School/School/tile_shadow_school_roof.png": {
+    "mtime": 1795992120.1160479,
+    "seen": 1795994381.6460607,
+    "ast_hash": "2e926a7226f5bae5f6228a56320da53e",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Enemies/FinalRunEnemy.cs": {
+    "mtime": 1796035930.0161388,
+    "seen": 1796071467.741438,
+    "ast_hash": "7a5d6c3be07fab1b80a3b0dc2a107d89",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Enemies/WindowStalker.cs": {
+    "mtime": 1795995666.4328537,
+    "seen": 1796010480.9783545,
+    "ast_hash": "74483902b2e89660726d7efb418d9d18",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Construction/decor_light_site_building.png": {
+    "mtime": 1795999125.5810695,
+    "seen": 1796010480.9786687,
+    "ast_hash": "d45e96e38ab5ff7cdbac5fa7ac3ac177",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Construction/decor_light_site_crane.png": {
+    "mtime": 1795999125.6186998,
+    "seen": 1796010480.9786706,
+    "ast_hash": "ff961e56a083d3fb6429e0d271aca549",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Construction/decor_shadow_site_building.png": {
+    "mtime": 1795999125.5885816,
+    "seen": 1796010480.9786718,
+    "ast_hash": "558b2d2928d8172ed61b60182624864b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Construction/decor_shadow_site_crane.png": {
+    "mtime": 1795999125.6242797,
+    "seen": 1796010480.978673,
+    "ast_hash": "dae85d97f81fa39723a58f7c083ca330",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Playground/decor_light_park_seesaw.png": {
+    "mtime": 1795998981.5953245,
+    "seen": 1796010480.9787283,
+    "ast_hash": "647a7089ac319c2b12cd410a115235f1",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Playground/decor_light_park_slide.png": {
+    "mtime": 1795998981.5760343,
+    "seen": 1796010480.978729,
+    "ast_hash": "d5417eedfa8ab5a0ddda20fbaa3df076",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Playground/decor_light_park_swings.png": {
+    "mtime": 1795998981.5872335,
+    "seen": 1796010480.9787295,
+    "ast_hash": "ed00cf695e2924f3d4386f2380b1d93d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Playground/decor_shadow_park_seesaw.png": {
+    "mtime": 1795998981.5963638,
+    "seen": 1796010480.9787304,
+    "ast_hash": "aaba219f513cfa7209b186a4944a480e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Playground/decor_shadow_park_slide.png": {
+    "mtime": 1795998981.5775466,
+    "seen": 1796010480.9787316,
+    "ast_hash": "0a19af9d39e599f1513300ea1fb34216",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Playground/decor_shadow_park_swings.png": {
+    "mtime": 1795998981.5882423,
+    "seen": 1796010480.9787323,
+    "ast_hash": "65644c57566e263803a116122d55b7f5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/SweetShop/decor_light_sweet_awning.png": {
+    "mtime": 1795998981.5231674,
+    "seen": 1796010480.9788203,
+    "ast_hash": "7fc27e704383e16a96fdcd2bfc7734e8",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/SweetShop/decor_light_sweet_counter.png": {
+    "mtime": 1795998981.534289,
+    "seen": 1796010480.978821,
+    "ast_hash": "a8c12e75d896241077f8fa9c22f9cb6a",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/SweetShop/decor_light_sweet_house_window.png": {
+    "mtime": 1795998981.564823,
+    "seen": 1796010480.978822,
+    "ast_hash": "88e1d69256b7ace153e7b51fe63f5d19",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/SweetShop/decor_light_sweet_jar_shelf.png": {
+    "mtime": 1795998981.5505624,
+    "seen": 1796010480.9788227,
+    "ast_hash": "ad30d2d53de7c22a1772532845fcd507",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/SweetShop/decor_light_sweet_lollipops.png": {
+    "mtime": 1795998981.5539267,
+    "seen": 1796010480.9788232,
+    "ast_hash": "bd290aadcc54c1945afbf6e505d2f774",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/SweetShop/decor_light_sweet_sign.png": {
+    "mtime": 1795998981.5181437,
+    "seen": 1796010480.978824,
+    "ast_hash": "f696da7ee9eb5df80722e2e82825edc6",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/SweetShop/decor_shadow_sweet_awning.png": {
+    "mtime": 1795998981.5231674,
+    "seen": 1796010480.9788246,
+    "ast_hash": "cc328ec4decb0c6b2eeecba6e673d588",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/SweetShop/decor_shadow_sweet_counter.png": {
+    "mtime": 1795998981.534289,
+    "seen": 1796010480.9788253,
+    "ast_hash": "e195226f55e9c9380d91542b92a08016",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/SweetShop/decor_shadow_sweet_house_window.png": {
+    "mtime": 1795998981.5663276,
+    "seen": 1796010480.9788258,
+    "ast_hash": "f046be405a5dadd48dfbfe68f764b9a3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/SweetShop/decor_shadow_sweet_jar_shelf.png": {
+    "mtime": 1795998981.5515687,
+    "seen": 1796010480.9788265,
+    "ast_hash": "692d20be84b45e6ce41be9fbdc83524e",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/SweetShop/decor_shadow_sweet_lollipops.png": {
+    "mtime": 1795998981.5539267,
+    "seen": 1796010480.978827,
+    "ast_hash": "df90fac0c747ac8ada92e3e693b6f72b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/SweetShop/decor_shadow_sweet_sign.png": {
+    "mtime": 1795998981.5186489,
+    "seen": 1796010480.9788277,
+    "ast_hash": "5b597c4788c1b92526b23d999e12f16e",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Enemies/StompShake.cs": {
+    "mtime": 1796070952.8615324,
+    "seen": 1796071467.7414424,
+    "ast_hash": "b633ebb7b5b3cae1305b955ef88ff1ee",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Systems/DarknessZone.cs": {
+    "mtime": 1796062718.5847037,
+    "seen": 1796071467.7414649,
+    "ast_hash": "bcfe7e59845dfd8b9b6729c31eba1481",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/Systems/RunTries.cs": {
+    "mtime": 1796059092.1452801,
+    "seen": 1796071467.741473,
+    "ast_hash": "a40b6d6a657c6b6a50abe937dd6c7b54",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/RunTriesDisplay.cs": {
+    "mtime": 1796037701.7692857,
+    "seen": 1796071467.7414854,
+    "ast_hash": "bfdb896d75239360b848c4179c048944",
+    "semantic_hash": ""
+  },
+  "Assets/Scripts/UI/SoulEatenScreen.cs": {
+    "mtime": 1796060040.2774785,
+    "seen": 1796071467.741488,
+    "ast_hash": "4ee14d9dc4ffedb0589bd774d9275748",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_grate_0.png": {
+    "mtime": 1796030297.3378131,
+    "seen": 1796071467.7415178,
+    "ast_hash": "b85bccc1190348d673154f1ce96c334d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_grate_1.png": {
+    "mtime": 1796030297.340336,
+    "seen": 1796071467.7415195,
+    "ast_hash": "b33195a6a05915e87618d1d488b01e06",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_grate_2.png": {
+    "mtime": 1796030297.3418503,
+    "seen": 1796071467.7415202,
+    "ast_hash": "6e5cb3a2ca03f34041c9313278b08a70",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_grate_3.png": {
+    "mtime": 1796030297.3418503,
+    "seen": 1796071467.741521,
+    "ast_hash": "aa675834d75506a2833472e81ed44545",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_grate_4.png": {
+    "mtime": 1796030297.3433876,
+    "seen": 1796071467.7415218,
+    "ast_hash": "14711885fbca6e802a7ab380e3983f03",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_sewerdoor_0.png": {
+    "mtime": 1796068393.6277997,
+    "seen": 1796071467.7415297,
+    "ast_hash": "14cc49813c434a71631f7fad7001b8e3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_sewerdoor_1.png": {
+    "mtime": 1796068393.6288116,
+    "seen": 1796071467.741531,
+    "ast_hash": "5e0fa60c6dc4c6ad73d62fc0cd7650cb",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_sewerdoor_2.png": {
+    "mtime": 1796068393.629882,
+    "seen": 1796071467.7415316,
+    "ast_hash": "f634b8a3cda96c37cbbd86810321f6f6",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_sewerdoor_3.png": {
+    "mtime": 1796068393.629882,
+    "seen": 1796071467.7415326,
+    "ast_hash": "c352ad63c6ee459e86d3e4930fbd23b5",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Light/anim_light_sewerdoor_4.png": {
+    "mtime": 1796068393.6313891,
+    "seen": 1796071467.7415338,
+    "ast_hash": "5ca517b452d4d0dcfbc5458c2715c8e6",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_grate_0.png": {
+    "mtime": 1796029232.677698,
+    "seen": 1796071467.7415402,
+    "ast_hash": "db3db2d3b98585b19e01d211148081ea",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_grate_1.png": {
+    "mtime": 1796029232.6797235,
+    "seen": 1796071467.7415411,
+    "ast_hash": "decb1127a8e7acdda66d0a0a66028a0b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_grate_2.png": {
+    "mtime": 1796029232.680722,
+    "seen": 1796071467.7415419,
+    "ast_hash": "3f0c16677bb13278e2c2c27e3b1d2060",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_grate_3.png": {
+    "mtime": 1796029232.6822278,
+    "seen": 1796071467.7415426,
+    "ast_hash": "8ff4190885fed3ba6259861ceab82e83",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_grate_4.png": {
+    "mtime": 1796029232.6827464,
+    "seen": 1796071467.7415435,
+    "ast_hash": "ac725c394bae01a1729070a5ce7a3964",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_sewerdoor_0.png": {
+    "mtime": 1796068393.6329186,
+    "seen": 1796071467.741549,
+    "ast_hash": "9dec6ce89cb2f54d209f6bb67cfd858c",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_sewerdoor_1.png": {
+    "mtime": 1796068393.6339457,
+    "seen": 1796071467.7415497,
+    "ast_hash": "731e2cecaf3611078f5f15c66c7f6bf3",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_sewerdoor_2.png": {
+    "mtime": 1796068393.6349506,
+    "seen": 1796071467.741551,
+    "ast_hash": "20d1f4c283ca8aa57db4e27d04996c30",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_sewerdoor_3.png": {
+    "mtime": 1796068393.635455,
+    "seen": 1796071467.741552,
+    "ast_hash": "d32a763e927db18e29c9be7086d1da5d",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Doors/Shadow/anim_shadow_sewerdoor_4.png": {
+    "mtime": 1796068393.635455,
+    "seen": 1796071467.7415528,
+    "ast_hash": "252c9a2a2bba7fe5d94763aa07f695fd",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Ring/item_ring_0.png": {
+    "mtime": 1796060974.2157104,
+    "seen": 1796071467.7416213,
+    "ast_hash": "326a26673254e012e3264167cefb581b",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Ring/item_ring_1.png": {
+    "mtime": 1796060974.2167113,
+    "seen": 1796071467.741622,
+    "ast_hash": "0d421cea492df8ebe42f5bef21eecdc9",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Ring/item_ring_2.png": {
+    "mtime": 1796060974.218215,
+    "seen": 1796071467.7416227,
+    "ast_hash": "42f02e2f02a3135e911ccfe965410de4",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Animation/Orbs/Ring/item_ring_3.png": {
+    "mtime": 1796060974.219222,
+    "seen": 1796071467.7416239,
+    "ast_hash": "82223e431ff883f2499947cad9906616",
+    "semantic_hash": ""
+  },
+  "Assets/Art/Graphics/Common/Shadow/item_shadow_key.png": {
+    "mtime": 1796068393.6379664,
+    "seen": 1796071467.7417426,
+    "ast_hash": "74f71b34aeb1295eaa50a6d6ecc10812",
     "semantic_hash": ""
   }
 }

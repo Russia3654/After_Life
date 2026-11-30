@@ -117,7 +117,8 @@ namespace AfterLife.Systems
             {
                 LevelId = next.LevelId,
                 HitPoints = playerHealth.Current + healthPerLevel,
-                CarriedOrbs = orbCounter.Count
+                CarriedOrbs = orbCounter.Count,
+                HasRing = orbCounter.HasRing
             });
             Load(next.SceneName);
         }

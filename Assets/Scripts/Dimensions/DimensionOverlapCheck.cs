@@ -23,6 +23,10 @@ namespace AfterLife.Dimensions
         [SerializeField, Min(0f)]
         private float contactTolerance = 0.15f;
 
+        [Tooltip("Soul-eaten lines when this kills in a final run. Empty uses the default lines.")]
+        [SerializeField, TextArea]
+        private string[] deathLines;
+
         private Collider2D playerCollider;
         private Health health;
         private readonly Collider2D[] overlapResults = new Collider2D[8];
@@ -87,7 +91,7 @@ namespace AfterLife.Dimensions
         /// <summary>Costs health for switching into a solid.</summary>
         private void ApplyOverlapDamage()
         {
-            health.TakeDamage(overlapDamage);
+            health.TakeDamage(overlapDamage, deathLines: deathLines);
         }
     }
 }

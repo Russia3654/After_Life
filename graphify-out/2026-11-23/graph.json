@@ -4,6 +4,25 @@
   "graph": {},
   "nodes": [
     {
+      "id": "assets_scripts_dimensions_dimension_afterlife_dimensions_dimension",
+      "label": "Dimension",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "DimensionManager.cs",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s0"
+        ]
+      },
+      "norm_label": "dimension",
+      "source_file": "Assets/Scripts/Dimensions/Dimension.cs",
+      "source_location": "L4"
+    },
+    {
       "id": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
       "label": "PlayerController",
       "_callable": true,
@@ -20,6 +39,63 @@
       },
       "norm_label": "playercontroller",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L9"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "label": "DimensionManager",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s69"
+        ]
+      },
+      "norm_label": "dimensionmanager",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L11"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld",
+      "label": "DimensionWorld",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "DimensionWorld",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s22"
+        ]
+      },
+      "norm_label": "dimensionworld",
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L9"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck",
+      "label": "DimensionOverlapCheck",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "DimensionOverlapCheck",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s22"
+        ]
+      },
+      "norm_label": "dimensionoverlapcheck",
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
       "source_location": "L9"
     },
     {
@@ -40,13 +116,13 @@
             "callee": "IsPressed",
             "receiver_type": "InputAction",
             "lang": "csharp",
-            "line": "L99"
+            "line": "L112"
           }
         ]
       },
       "norm_label": ".fixedupdate()",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L97"
+      "source_location": "L110"
     },
     {
       "id": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_ondestroy",
@@ -66,13 +142,13 @@
             "callee": "Dispose",
             "receiver_type": "InputAction",
             "lang": "csharp",
-            "line": "L82"
+            "line": "L93"
           }
         ]
       },
       "norm_label": ".ondestroy()",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L80"
+      "source_location": "L91"
     },
     {
       "id": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_ondisable",
@@ -92,13 +168,13 @@
             "callee": "Disable",
             "receiver_type": "InputAction",
             "lang": "csharp",
-            "line": "L74"
+            "line": "L85"
           }
         ]
       },
       "norm_label": ".ondisable()",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L72"
+      "source_location": "L83"
     },
     {
       "id": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_ondrawgizmosselected",
@@ -118,13 +194,13 @@
             "callee": "DrawWireCube",
             "receiver_type": "Gizmos",
             "lang": "csharp",
-            "line": "L144"
+            "line": "L177"
           }
         ]
       },
       "norm_label": ".ondrawgizmosselected()",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L136"
+      "source_location": "L169"
     },
     {
       "id": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_onenable",
@@ -144,13 +220,13 @@
             "callee": "Enable",
             "receiver_type": "InputAction",
             "lang": "csharp",
-            "line": "L66"
+            "line": "L77"
           }
         ]
       },
       "norm_label": ".onenable()",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L64"
+      "source_location": "L75"
     },
     {
       "id": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_awake",
@@ -170,19 +246,45 @@
             "callee": "AddCompositeBinding",
             "receiver_type": "InputAction",
             "lang": "csharp",
-            "line": "L51"
+            "line": "L62"
           },
           {
             "callee": "AddBinding",
             "receiver_type": "InputAction",
             "lang": "csharp",
-            "line": "L55"
+            "line": "L66"
           }
         ]
       },
       "norm_label": ".awake()",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L46"
+      "source_location": "L57"
+    },
+    {
+      "id": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_applyjumpcut",
+      "label": ".ApplyJumpCut()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 4,
+      "community_name": ".Update",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Player",
+        "scope_chain": [
+          "s54"
+        ],
+        "unresolved_calls": [
+          {
+            "callee": "WasReleasedThisFrame",
+            "receiver_type": "InputAction",
+            "lang": "csharp",
+            "line": "L146"
+          }
+        ]
+      },
+      "norm_label": ".applyjumpcut()",
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L144"
     },
     {
       "id": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_tryjump",
@@ -196,19 +298,11 @@
         "namespace": "AfterLife.Player",
         "scope_chain": [
           "s54"
-        ],
-        "unresolved_calls": [
-          {
-            "callee": "WasPressedThisFrame",
-            "receiver_type": "InputAction",
-            "lang": "csharp",
-            "line": "L113"
-          }
         ]
       },
       "norm_label": ".tryjump()",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L111"
+      "source_location": "L131"
     },
     {
       "id": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_update",
@@ -228,13 +322,13 @@
             "callee": "ReadValue",
             "receiver_type": "InputAction",
             "lang": "csharp",
-            "line": "L90"
+            "line": "L101"
           }
         ]
       },
       "norm_label": ".update()",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L88"
+      "source_location": "L99"
     },
     {
       "id": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_updatefacing",
@@ -254,13 +348,13 @@
             "callee": "Abs",
             "receiver_type": "Mathf",
             "lang": "csharp",
-            "line": "L124"
+            "line": "L157"
           }
         ]
       },
       "norm_label": ".updatefacing()",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L122"
+      "source_location": "L155"
     },
     {
       "id": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_updategroundedstate",
@@ -280,13 +374,415 @@
             "callee": "OverlapBox",
             "receiver_type": "Physics2D",
             "lang": "csharp",
-            "line": "L106"
+            "line": "L119"
           }
         ]
       },
       "norm_label": ".updategroundedstate()",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L104"
+      "source_location": "L117"
+    },
+    {
+      "id": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_updatejumptimers",
+      "label": ".UpdateJumpTimers()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 4,
+      "community_name": ".Update",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Player",
+        "scope_chain": [
+          "s54"
+        ],
+        "unresolved_calls": [
+          {
+            "callee": "WasPressedThisFrame",
+            "receiver_type": "InputAction",
+            "lang": "csharp",
+            "line": "L127"
+          }
+        ]
+      },
+      "norm_label": ".updatejumptimers()",
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L124"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_awake",
+      "label": ".Awake()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s69"
+        ],
+        "unresolved_calls": [
+          {
+            "callee": "AddBinding",
+            "receiver_type": "InputAction",
+            "lang": "csharp",
+            "line": "L32"
+          }
+        ]
+      },
+      "norm_label": ".awake()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_ondestroy",
+      "label": ".OnDestroy()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s69"
+        ],
+        "unresolved_calls": [
+          {
+            "callee": "Dispose",
+            "receiver_type": "InputAction",
+            "lang": "csharp",
+            "line": "L59"
+          }
+        ]
+      },
+      "norm_label": ".ondestroy()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L57"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_ondisable",
+      "label": ".OnDisable()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s69"
+        ],
+        "unresolved_calls": [
+          {
+            "callee": "Disable",
+            "receiver_type": "InputAction",
+            "lang": "csharp",
+            "line": "L53"
+          }
+        ]
+      },
+      "norm_label": ".ondisable()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L50"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_onenable",
+      "label": ".OnEnable()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s69"
+        ],
+        "unresolved_calls": [
+          {
+            "callee": "Enable",
+            "receiver_type": "InputAction",
+            "lang": "csharp",
+            "line": "L40"
+          }
+        ]
+      },
+      "norm_label": ".onenable()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L37"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_onswitchperformed",
+      "label": ".OnSwitchPerformed()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s69"
+        ]
+      },
+      "norm_label": ".onswitchperformed()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L77"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_setdimension",
+      "label": ".SetDimension()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s69"
+        ],
+        "unresolved_calls": [
+          {
+            "callee": "Invoke",
+            "receiver_type": "DimensionChanged",
+            "lang": "csharp",
+            "line": "L73"
+          }
+        ]
+      },
+      "norm_label": ".setdimension()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L70"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_start",
+      "label": ".Start()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s69"
+        ],
+        "unresolved_calls": [
+          {
+            "callee": "Invoke",
+            "receiver_type": "DimensionChanged",
+            "lang": "csharp",
+            "line": "L46"
+          }
+        ]
+      },
+      "norm_label": ".start()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_switch",
+      "label": ".Switch()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s69"
+        ]
+      },
+      "norm_label": ".switch()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L63"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld_ondimensionchanged",
+      "label": ".OnDimensionChanged()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "DimensionWorld",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s22"
+        ]
+      },
+      "norm_label": ".ondimensionchanged()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L30"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld_ondisable",
+      "label": ".OnDisable()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "DimensionWorld",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s22"
+        ]
+      },
+      "norm_label": ".ondisable()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld_onenable",
+      "label": ".OnEnable()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "DimensionWorld",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s22"
+        ]
+      },
+      "norm_label": ".onenable()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L17"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_applyoverlapdamage",
+      "label": ".ApplyOverlapDamage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "DimensionOverlapCheck",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s22"
+        ],
+        "unresolved_calls": [
+          {
+            "callee": "Log",
+            "receiver_type": "Debug",
+            "lang": "csharp",
+            "line": "L63"
+          }
+        ]
+      },
+      "norm_label": ".applyoverlapdamage()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L61"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_awake",
+      "label": ".Awake()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "DimensionOverlapCheck",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s22"
+        ]
+      },
+      "norm_label": ".awake()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L21"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_isoverlappingsolid",
+      "label": ".IsOverlappingSolid()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "DimensionOverlapCheck",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s22"
+        ],
+        "unresolved_calls": [
+          {
+            "callee": "SetLayerMask",
+            "receiver_type": "ContactFilter2D",
+            "lang": "csharp",
+            "line": "L54"
+          },
+          {
+            "callee": "Overlap",
+            "receiver_type": "Collider2D",
+            "lang": "csharp",
+            "line": "L57"
+          }
+        ]
+      },
+      "norm_label": ".isoverlappingsolid()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L51"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_ondimensionchanged",
+      "label": ".OnDimensionChanged()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "DimensionOverlapCheck",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s22"
+        ]
+      },
+      "norm_label": ".ondimensionchanged()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L40"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_ondisable",
+      "label": ".OnDisable()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "DimensionOverlapCheck",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s22"
+        ]
+      },
+      "norm_label": ".ondisable()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L33"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_onenable",
+      "label": ".OnEnable()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "DimensionOverlapCheck",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s22"
+        ]
+      },
+      "norm_label": ".onenable()",
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L27"
     },
     {
       "id": "claude",
@@ -373,22 +869,116 @@
       "source_location": "L1"
     },
     {
+      "id": "assets_scripts_dimensions_dimension",
+      "label": "Dimension.cs",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "DimensionManager.cs",
+      "file_type": "code",
+      "norm_label": "dimension.cs",
+      "source_file": "Assets/Scripts/Dimensions/Dimension.cs",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimension_afterlife_dimensions_dimension_light",
+      "label": "Light",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "DimensionManager.cs",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s0"
+        ]
+      },
+      "norm_label": "light",
+      "source_file": "Assets/Scripts/Dimensions/Dimension.cs",
+      "source_location": "L6"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimension_afterlife_dimensions_dimension_shadow",
+      "label": "Shadow",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "DimensionManager.cs",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s0"
+        ]
+      },
+      "norm_label": "shadow",
+      "source_file": "Assets/Scripts/Dimensions/Dimension.cs",
+      "source_location": "L7"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionmanager",
+      "label": "DimensionManager.cs",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "DimensionManager.cs",
+      "file_type": "code",
+      "norm_label": "dimensionmanager.cs",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionoverlapcheck",
+      "label": "DimensionOverlapCheck.cs",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "DimensionManager.cs",
+      "file_type": "code",
+      "norm_label": "dimensionoverlapcheck.cs",
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionworld",
+      "label": "DimensionWorld.cs",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "DimensionManager.cs",
+      "file_type": "code",
+      "norm_label": "dimensionworld.cs",
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L1"
+    },
+    {
       "id": "assets_scripts_player_playercontroller",
       "label": "PlayerController.cs",
       "_origin": "ast",
       "community": 1,
-      "community_name": "PlayerController.cs",
+      "community_name": "DimensionManager.cs",
       "file_type": "code",
       "norm_label": "playercontroller.cs",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
       "source_location": "L1"
     },
     {
+      "id": "csharp_namespace:0d1be69f85434d2c",
+      "label": "AfterLife.Dimensions",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "DimensionManager.cs",
+      "file_type": "code",
+      "metadata": {
+        "kind": "csharp_namespace",
+        "namespace": "AfterLife.Dimensions"
+      },
+      "norm_label": "afterlife.dimensions",
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L3",
+      "type": "namespace"
+    },
+    {
       "id": "csharp_namespace:27abfaa362c8129e",
       "label": "AfterLife.Player",
       "_origin": "ast",
       "community": 1,
-      "community_name": "PlayerController.cs",
+      "community_name": "DimensionManager.cs",
       "file_type": "code",
       "metadata": {
         "kind": "csharp_namespace",
@@ -414,40 +1004,7 @@
       },
       "norm_label": "isgrounded",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L43"
-    },
-    {
-      "id": "inputaction",
-      "label": "InputAction",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "PlayerController",
-      "file_type": "code",
-      "norm_label": "inputaction",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "layermask",
-      "label": "LayerMask",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "PlayerController",
-      "file_type": "code",
-      "norm_label": "layermask",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "monobehaviour",
-      "label": "MonoBehaviour",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "PlayerController",
-      "file_type": "code",
-      "norm_label": "monobehaviour",
-      "source_file": "",
-      "source_location": ""
+      "source_location": "L54"
     },
     {
       "id": "transform",
@@ -483,11 +1040,139 @@
       "source_location": ""
     },
     {
+      "id": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_current",
+      "label": "Current",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "metadata": {
+        "namespace": "AfterLife.Dimensions",
+        "scope_chain": [
+          "s69"
+        ]
+      },
+      "norm_label": "current",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L24"
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionmanager_cs_dimension",
+      "label": "Dimension",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "norm_label": "dimension",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "callbackcontext",
+      "label": "CallbackContext",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "norm_label": "callbackcontext",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "inputaction",
+      "label": "InputAction",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "DimensionManager",
+      "file_type": "code",
+      "norm_label": "inputaction",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "assets_scripts_dimensions_dimensionworld_cs_dimension",
+      "label": "Dimension",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "DimensionWorld",
+      "file_type": "code",
+      "norm_label": "dimension",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "renderer",
+      "label": "Renderer",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "DimensionWorld",
+      "file_type": "code",
+      "norm_label": "renderer",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "collider2d",
+      "label": "Collider2D",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "DimensionOverlapCheck",
+      "file_type": "code",
+      "norm_label": "collider2d",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "dimension",
+      "label": "Dimension",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "DimensionOverlapCheck",
+      "file_type": "code",
+      "norm_label": "dimension",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "layermask",
+      "label": "LayerMask",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "DimensionOverlapCheck",
+      "file_type": "code",
+      "norm_label": "layermask",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "monobehaviour",
+      "label": "MonoBehaviour",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "DimensionOverlapCheck",
+      "file_type": "code",
+      "norm_label": "monobehaviour",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "system",
+      "label": "system",
+      "_origin": "semantic",
+      "community": 1,
+      "community_name": "DimensionManager.cs",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "system",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "unityengine",
       "label": "unityengine",
       "_origin": "semantic",
       "community": 1,
-      "community_name": "PlayerController.cs",
+      "community_name": "DimensionManager.cs",
       "external": true,
       "file_type": "concept",
       "norm_label": "unityengine",
@@ -499,7 +1184,7 @@
       "label": "unityengine_inputsystem",
       "_origin": "semantic",
       "community": 1,
-      "community_name": "PlayerController.cs",
+      "community_name": "DimensionManager.cs",
       "external": true,
       "file_type": "concept",
       "norm_label": "unityengine_inputsystem",
@@ -509,6 +1194,54 @@
   ],
   "links": [
     {
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_onswitchperformed",
+      "target": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_switch",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_switch",
+      "target": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_setdimension",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_ondimensionchanged",
+      "target": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_isoverlappingsolid",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_ondimensionchanged",
+      "target": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_applyoverlapdamage",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
       "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_update",
       "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_updatefacing",
       "relation": "calls",
@@ -517,7 +1250,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L91",
+      "source_location": "L102",
       "weight": 1.0
     },
     {
@@ -529,7 +1262,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L92",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_update",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_updatejumptimers",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L104",
       "weight": 1.0
     },
     {
@@ -541,7 +1286,79 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L93",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_update",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_applyjumpcut",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck",
+      "target": "collider2d",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "field",
+      "metadata": {
+        "ref_token": "Collider2D"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "target": "assets_scripts_dimensions_dimensionmanager_cs_dimension",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "field",
+      "metadata": {
+        "ref_token": "Dimension"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld",
+      "target": "assets_scripts_dimensions_dimensionworld_cs_dimension",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "field",
+      "metadata": {
+        "ref_token": "Dimension"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "target": "inputaction",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "field",
+      "metadata": {
+        "ref_token": "InputAction"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -556,7 +1373,22 @@
         "ref_token": "InputAction"
       },
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L36",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck",
+      "target": "layermask",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "field",
+      "metadata": {
+        "ref_token": "LayerMask"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L12",
       "weight": 1.0
     },
     {
@@ -571,7 +1403,7 @@
         "ref_token": "LayerMask"
       },
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L30",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -586,7 +1418,7 @@
         "ref_token": "Rigidbody2D"
       },
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L33",
+      "source_location": "L43",
       "weight": 1.0
     },
     {
@@ -601,7 +1433,7 @@
         "ref_token": "Transform"
       },
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L25",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -616,7 +1448,19 @@
         "ref_token": "Vector2"
       },
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L28",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "target": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_current",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "field",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -628,7 +1472,52 @@
       "confidence_score": 1.0,
       "context": "field",
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L43",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_awake",
+      "target": "collider2d",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "generic_arg",
+      "metadata": {
+        "ref_token": "Collider2D"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld_ondimensionchanged",
+      "target": "collider2d",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "generic_arg",
+      "metadata": {
+        "ref_token": "Collider2D"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld_ondimensionchanged",
+      "target": "renderer",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "generic_arg",
+      "metadata": {
+        "ref_token": "Renderer"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L34",
       "weight": 1.0
     },
     {
@@ -643,7 +1532,75 @@
         "ref_token": "Rigidbody2D"
       },
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L48",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionmanager",
+      "target": "system",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "metadata": {
+        "using_kind": "namespace",
+        "target_fqn": "System",
+        "scope_kind": "file"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionmanager",
+      "target": "unityengine",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "metadata": {
+        "using_kind": "namespace",
+        "target_fqn": "UnityEngine",
+        "scope_kind": "file"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck",
+      "target": "unityengine",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "metadata": {
+        "using_kind": "namespace",
+        "target_fqn": "UnityEngine",
+        "scope_kind": "file"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionworld",
+      "target": "unityengine",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "metadata": {
+        "using_kind": "namespace",
+        "target_fqn": "UnityEngine",
+        "scope_kind": "file"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L1",
       "weight": 1.0
     },
     {
@@ -664,6 +1621,23 @@
       "weight": 1.0
     },
     {
+      "source": "assets_scripts_dimensions_dimensionmanager",
+      "target": "unityengine_inputsystem",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "metadata": {
+        "using_kind": "namespace",
+        "target_fqn": "UnityEngine.InputSystem",
+        "scope_kind": "file"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
       "source": "assets_scripts_player_playercontroller",
       "target": "unityengine_inputsystem",
       "relation": "imports",
@@ -681,6 +1655,110 @@
       "weight": 1.0
     },
     {
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_onswitchperformed",
+      "target": "callbackcontext",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "parameter_type",
+      "metadata": {
+        "ref_token": "CallbackContext",
+        "qualified": true,
+        "ref_qualifier": "InputAction"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_setdimension",
+      "target": "assets_scripts_dimensions_dimensionmanager_cs_dimension",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "parameter_type",
+      "metadata": {
+        "ref_token": "Dimension"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_ondimensionchanged",
+      "target": "dimension",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "parameter_type",
+      "metadata": {
+        "ref_token": "Dimension"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld_ondimensionchanged",
+      "target": "assets_scripts_dimensions_dimensionworld_cs_dimension",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "parameter_type",
+      "metadata": {
+        "ref_token": "Dimension"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "target": "monobehaviour",
+      "relation": "inherits",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "metadata": {
+        "ref_token": "MonoBehaviour"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck",
+      "target": "monobehaviour",
+      "relation": "inherits",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "metadata": {
+        "ref_token": "MonoBehaviour"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld",
+      "target": "monobehaviour",
+      "relation": "inherits",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "metadata": {
+        "ref_token": "MonoBehaviour"
+      },
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
       "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
       "target": "monobehaviour",
       "relation": "inherits",
@@ -691,6 +1769,116 @@
         "ref_token": "MonoBehaviour"
       },
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimension_afterlife_dimensions_dimension",
+      "target": "assets_scripts_dimensions_dimension_afterlife_dimensions_dimension_light",
+      "relation": "case_of",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/Dimension.cs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimension_afterlife_dimensions_dimension",
+      "target": "assets_scripts_dimensions_dimension_afterlife_dimensions_dimension_shadow",
+      "relation": "case_of",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/Dimension.cs",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimension",
+      "target": "csharp_namespace:0d1be69f85434d2c",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/Dimension.cs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimension",
+      "target": "assets_scripts_dimensions_dimension_afterlife_dimensions_dimension",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/Dimension.cs",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionmanager",
+      "target": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionmanager",
+      "target": "csharp_namespace:0d1be69f85434d2c",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck",
+      "target": "csharp_namespace:0d1be69f85434d2c",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck",
+      "target": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionworld",
+      "target": "csharp_namespace:0d1be69f85434d2c",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionworld",
+      "target": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
       "source_location": "L9",
       "weight": 1.0
     },
@@ -783,102 +1971,190 @@
       "weight": 1.0
     },
     {
-      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
-      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_updategroundedstate",
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "target": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_awake",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L104",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L27",
       "weight": 1.0
     },
     {
-      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
-      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_tryjump",
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "target": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_onenable",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L111",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L37",
       "weight": 1.0
     },
     {
-      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
-      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_updatefacing",
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "target": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_start",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L122",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L44",
       "weight": 1.0
     },
     {
-      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
-      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_ondrawgizmosselected",
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "target": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_ondisable",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L136",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
-      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
-      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_awake",
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "target": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_ondestroy",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L46",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L57",
       "weight": 1.0
     },
     {
-      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
-      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_onenable",
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "target": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_switch",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L64",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L63",
       "weight": 1.0
     },
     {
-      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
-      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_ondisable",
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "target": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_setdimension",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L72",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L70",
       "weight": 1.0
     },
     {
-      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
-      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_ondestroy",
+      "source": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager",
+      "target": "assets_scripts_dimensions_dimensionmanager_afterlife_dimensions_dimensionmanager_onswitchperformed",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L80",
+      "source_file": "Assets/Scripts/Dimensions/DimensionManager.cs",
+      "source_location": "L77",
       "weight": 1.0
     },
     {
-      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
-      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_update",
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck",
+      "target": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_awake",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L88",
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck",
+      "target": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_onenable",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck",
+      "target": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_ondisable",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck",
+      "target": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_ondimensionchanged",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck",
+      "target": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_isoverlappingsolid",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck",
+      "target": "assets_scripts_dimensions_dimensionoverlapcheck_afterlife_dimensions_dimensionoverlapcheck_applyoverlapdamage",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionOverlapCheck.cs",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld",
+      "target": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld_onenable",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld",
+      "target": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld_ondisable",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld",
+      "target": "assets_scripts_dimensions_dimensionworld_afterlife_dimensions_dimensionworld_ondimensionchanged",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Dimensions/DimensionWorld.cs",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -889,10 +2165,131 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Assets/Scripts/Player/PlayerController.cs",
-      "source_location": "L97",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_updategroundedstate",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_updatejumptimers",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_tryjump",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_applyjumpcut",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L144",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_updatefacing",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_ondrawgizmosselected",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L169",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_awake",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_onenable",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_ondisable",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_ondestroy",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_scripts_player_playercontroller_afterlife_player_playercontroller",
+      "target": "assets_scripts_player_playercontroller_afterlife_player_playercontroller_update",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Assets/Scripts/Player/PlayerController.cs",
+      "source_location": "L99",
       "weight": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "b9ded3bc0d87d7f808292bf9d43880814d634dcf"
+  "built_at_commit": "6a010e27df2a1154c56afb91f7cc1aa9c0b58bdb"
 }
