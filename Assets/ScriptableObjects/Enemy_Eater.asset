@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Enemy_Eater
   m_EditorClassIdentifier: Assembly-CSharp::AfterLife.Data.EnemyData
   contactDamage: 999
-  moveSpeed: 4.5
+  costsRunTry: 0
+  moveSpeed: 8.6
   patrolDistance: 6
   detectionRange: 8.8
   jumpVelocity: 11

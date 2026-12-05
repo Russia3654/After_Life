@@ -10,6 +10,7 @@ namespace AfterLife.Enemies
     {
         private const float Right = 1f;
         private const float Left = -1f;
+        private const float ParabolaFactor = 4f;
 
         [Header("Chase")]
         [Tooltip("Who to chase.")]
@@ -23,6 +24,18 @@ namespace AfterLife.Enemies
         [Tooltip("Where the enemy appears.")]
         [SerializeField]
         private Vector2 spawnPoint = new Vector2(70f, 0.9f);
+
+        [Tooltip("Where the leap starts. Keep it out of the camera view, behind the school.")]
+        [SerializeField]
+        private Vector2 leapStart = new Vector2(56f, 14f);
+
+        [Tooltip("Seconds the leap over the school takes.")]
+        [SerializeField, Min(0.1f)]
+        private float leapDuration = 1.4f;
+
+        [Tooltip("How many units higher than the straight line the leap peaks.")]
+        [SerializeField, Min(0f)]
+        private float leapHeight = 4f;
 
         [Tooltip("Marker on the front wall of the building that stops the enemy.")]
         [SerializeField]
@@ -44,6 +57,8 @@ namespace AfterLife.Enemies
         private Collider2D bodyCollider;
         private bool isChasing;
         private bool isPatrolling;
+        private bool isLeaping;
+        private float leapTime;
         private float direction = Right;
 
         /// <summary>Caches the collider.</summary>
@@ -59,6 +74,7 @@ namespace AfterLife.Enemies
             base.ResetToStart();
             isChasing = false;
             isPatrolling = false;
+            isLeaping = false;
             direction = Right;
             windowEater.SetActive(true);
         }
@@ -75,6 +91,11 @@ namespace AfterLife.Enemies
 
                 return;
             }
+            if (isLeaping)
+            {
+                Leap();
+                return;
+            }
 
             TurnAtPatrolEnds();
 
@@ -83,13 +104,26 @@ namespace AfterLife.Enemies
             Body.MovePosition(Body.position + Vector2.right * step);
         }
 
-        /// <summary>Appears at the spawn point and begins running.</summary>
+        /// <summary>Starts the leap from behind the school.</summary>
         private void StartChase()
         {
             isChasing = true;
-            Body.position = spawnPoint;
-            transform.position = spawnPoint;
+            isLeaping = true;
+            leapTime = 0f;
+            Body.position = leapStart;
+            transform.position = leapStart;
             windowEater.SetActive(false);
+        }
+
+        /// <summary>Flies in an arc over the school to the spawn point, then the chase begins.</summary>
+        private void Leap()
+        {
+            leapTime += Time.fixedDeltaTime;
+            float progress = Mathf.Clamp01(leapTime / leapDuration);
+            Vector2 straight = Vector2.Lerp(leapStart, spawnPoint, progress);
+            float arc = leapHeight * ParabolaFactor * progress * (1f - progress);
+            Body.MovePosition(straight + Vector2.up * arc);
+            isLeaping = progress < 1f;
         }
 
         /// <summary>Turns back at the building wall, and again at the far end of the patrol.</summary>
