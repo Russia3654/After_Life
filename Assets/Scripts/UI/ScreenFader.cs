@@ -23,6 +23,8 @@ namespace AfterLife.UI
         private float fadeDuration = 0.6f;
 
         private CanvasGroup canvasGroup;
+        /// <summary>Raised when the black screen starts to lift, after the level name.</summary>
+        public static event System.Action Revealing;
 
         /// <summary>Starts fully black.</summary>
         private void Awake()
@@ -31,7 +33,7 @@ namespace AfterLife.UI
             canvasGroup.alpha = 1f;
         }
 
-                /// <summary>Shows a title on a frozen black screen, then reveals the scene.</summary>
+        /// <summary>Shows a title on a frozen black screen, then reveals the scene.</summary>
         /// <param name="levelName">Name to show. Empty skips the pause.</param>
         public IEnumerator FadeIn(string levelName)
         {
@@ -44,6 +46,7 @@ namespace AfterLife.UI
             }
 
             Time.timeScale = 1f;
+            Revealing?.Invoke();
             yield return Fade(0f);
         }
 

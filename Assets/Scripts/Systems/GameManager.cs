@@ -136,12 +136,20 @@ namespace AfterLife.Systems
             StartCoroutine(FadeOutAndLoad(sceneName));
         }
 
-        /// <summary>Waits for the screen to turn black, then loads the scene.</summary>
+                /// <summary>Loads the scene in the background while the screen fades to black, then switches to it.</summary>
         /// <param name="sceneName">The scene to load.</param>
         private IEnumerator FadeOutAndLoad(string sceneName)
         {
+            AsyncOperation loading = SceneManager.LoadSceneAsync(sceneName);
+            loading.allowSceneActivation = false;
             yield return fader.FadeOut();
-            SceneManager.LoadScene(sceneName);
+
+            while (loading.progress < 0.9f)
+            {
+                yield return null;
+            }
+
+            loading.allowSceneActivation = true;
         }
     }
 }
