@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using AfterLife.Interactables;
@@ -19,6 +20,10 @@ namespace AfterLife.Player
 
         private InputAction interactAction;
         private readonly Collider2D[] results = new Collider2D[8];
+        private Interactable current;
+
+        /// <summary>Raised when the player gets in or out of range of an interactable. Sends this player's transform, or null.</summary>
+        public static event Action<Transform> TargetChanged;
 
         /// <summary>Builds the interact input action.</summary>
         private void Awake()
@@ -26,6 +31,20 @@ namespace AfterLife.Player
             interactAction = new InputAction("Interact", InputActionType.Button);
             interactAction.AddBinding("<Keyboard>/e");
             interactAction.AddBinding("<Gamepad>/buttonWest");
+        }
+
+        /// <summary>Checks every frame whether an interactable is in range and announces changes.</summary>
+        private void Update()
+        {
+            Interactable closest = FindClosestInteractable();
+
+            if (closest == current)
+            {
+                return;
+            }
+
+            current = closest;
+            TargetChanged?.Invoke(current != null ? transform : null);
         }
 
         /// <summary>Enables the input and listens for the interact key.</summary>
@@ -40,6 +59,8 @@ namespace AfterLife.Player
         {
             interactAction.performed -= OnInteractPerformed;
             interactAction.Disable();
+            current = null;
+            TargetChanged?.Invoke(null);
         }
 
         /// <summary>Releases the native resources held by the action.</summary>
