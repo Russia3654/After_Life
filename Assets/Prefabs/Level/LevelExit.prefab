@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 5919125776036345404}
   - component: {fileID: 9020388145808501781}
   - component: {fileID: 752750714228746605}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: LevelExit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -153,9 +153,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ca781c8760246c4d90842fcf414d29d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AfterLife.Interactables.LevelExit
-  playerLayers:
-    serializedVersion: 2
-    m_Bits: 128
 --- !u!114 &752750714228746605
 MonoBehaviour:
   m_ObjectHideFlags: 0
