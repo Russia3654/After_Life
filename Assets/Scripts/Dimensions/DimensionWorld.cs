@@ -20,10 +20,15 @@ namespace AfterLife.Dimensions
         /// <summary>True while this world's dimension is active.</summary>
         public bool IsVisible { get; private set; } = true;
 
-        /// <summary>Starts listening for dimension changes.</summary>
+        /// <summary>Starts listening for dimension changes and catches up with the current world.</summary>
         private void OnEnable()
         {
             DimensionManager.DimensionChanged += OnDimensionChanged;
+
+            if (DimensionManager.Latest.HasValue)
+            {
+                OnDimensionChanged(DimensionManager.Latest.Value);
+            }
         }
 
         /// <summary>Stops listening for dimension changes.</summary>

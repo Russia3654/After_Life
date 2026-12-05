@@ -28,6 +28,9 @@ namespace AfterLife.Dimensions
         /// <summary>Raised only when the player presses the switch button, not on respawn or load.</summary>
         public static event Action PlayerSwitched;
 
+        /// <summary>The dimension most recently set, so objects that wake up late can catch up. Empty before the first one.</summary>
+        public static Dimension? Latest { get; private set; }
+
         /// <summary>The dimension the player is currently in.</summary>
         public Dimension Current { get; private set; }
 
@@ -35,7 +38,7 @@ namespace AfterLife.Dimensions
         private void Awake()
         {
             Current = startingDimension;
-
+            Latest = Current;
             switchAction = new InputAction("Switch", InputActionType.Button);
             switchAction.AddBinding("<Keyboard>/q");
             switchAction.AddBinding("<Gamepad>/buttonNorth");
@@ -78,6 +81,7 @@ namespace AfterLife.Dimensions
         public void SetDimension(Dimension dimension)
         {
             Current = dimension;
+            Latest = Current;
             DimensionChanged?.Invoke(Current);
         }
 
