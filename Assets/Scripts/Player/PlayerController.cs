@@ -55,6 +55,9 @@ namespace AfterLife.Player
         /// <summary>True while the player stands on a ground layer.</summary>
         public bool IsGrounded { get; private set; }
 
+        /// <summary>Velocity of the moving platform the player stands on. It is added to the walking speed.</summary>
+        public Vector2 PlatformVelocity { get; set; }
+
         /// <summary>Caches the Rigidbody2D and builds the input actions with their bindings.</summary>
         private void Awake()
         {
@@ -112,7 +115,7 @@ namespace AfterLife.Player
         private void FixedUpdate()
         {
             float speed = runAction.IsPressed() ? runSpeed : walkSpeed;
-            body.linearVelocity = new Vector2(moveInput * speed, body.linearVelocity.y);
+            body.linearVelocity = new Vector2(moveInput * speed + PlatformVelocity.x, body.linearVelocity.y);
         }
 
         /// <summary>Checks for ground below the player, ignoring frames where it is still rising.</summary>
