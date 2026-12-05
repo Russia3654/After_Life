@@ -130,6 +130,14 @@ namespace AfterLife.Systems
                 }
             }
 
+            foreach (ToggleSwitch toggle in FindAll<ToggleSwitch>())
+            {
+                if (toggle.IsOn)
+                {
+                    data.ActivatedIds.Add(toggle.UniqueId);
+                }
+            }
+
             foreach (KeyLock keyLock in FindAll<KeyLock>())
             {
                 if (keyLock.IsUnlocked)
@@ -203,6 +211,14 @@ namespace AfterLife.Systems
                 if (data.ActivatedIds.Contains(lever.UniqueId))
                 {
                     lever.TurnOn();
+                }
+            }
+
+            foreach (ToggleSwitch toggle in FindAll<ToggleSwitch>())
+            {
+                if (data.ActivatedIds.Contains(toggle.UniqueId))
+                {
+                    toggle.SetState(true);
                 }
             }
 
