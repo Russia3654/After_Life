@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 1075801303156925523}
   - component: {fileID: 6078166816088257669}
   - component: {fileID: 8686789934334852757}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MovingPlatform
   m_TagString: Untagged
   m_Icon: {fileID: 0}
