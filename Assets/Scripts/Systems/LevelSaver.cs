@@ -37,6 +37,7 @@ namespace AfterLife.Systems
         private RunTries runTries;
 
         private bool isRestoring;
+        private bool missedFlight;
 
         /// <summary>Listens for reached checkpoints.</summary>
         private void OnEnable()
@@ -95,7 +96,8 @@ namespace AfterLife.Systems
                 HitPoints = playerHealth.Current,
                 CarriedOrbs = orbCounter.Carried,
                 HasRing = orbCounter.HasRing,
-                UsedTries = runTries != null ? runTries.Used : 0
+                UsedTries = runTries != null ? runTries.Used : 0,
+                MissedFlight = missedFlight
             };
 
             data.HeldKeyIds.AddRange(inventory.HeldKeyIds);
@@ -187,6 +189,7 @@ namespace AfterLife.Systems
             RestorePlayer(data);
 
             isRestoring = false;
+            missedFlight = data.MissedFlight;
         }
 
         /// <summary>Hides the items already collected.</summary>

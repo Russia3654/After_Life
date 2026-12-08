@@ -24,6 +24,8 @@ namespace AfterLife.Data
         [SerializeField]
         private bool hasRing;
         [SerializeField]
+        private bool missedFlight;
+        [SerializeField]
         private List<string> collectedIds = new List<string>();
         [SerializeField]
         private List<string> activatedIds = new List<string>();
@@ -49,6 +51,9 @@ namespace AfterLife.Data
 
         /// <summary>True once the ring has been picked up.</summary>
         public bool HasRing { get => hasRing; set => hasRing = value; }
+
+        /// <summary>True when Level 4 was left by the arrivals door.</summary>
+        public bool MissedFlight { get => missedFlight; set => missedFlight = value; }
 
         /// <summary>The dimension to restore.</summary>
         public Dimension Dimension { get => dimension; set => dimension = value; }

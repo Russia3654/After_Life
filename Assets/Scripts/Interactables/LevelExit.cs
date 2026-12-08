@@ -9,6 +9,14 @@ namespace AfterLife.Interactables
     /// </summary>
     public class LevelExit : Interactable
     {
+        [Header("Story")]
+        [Tooltip("Ticked on the arrivals door: leaving here misses the flight.")]
+        [SerializeField]
+        private bool missesFlight;
+
+        /// <summary>True when the last exit used misses the flight.</summary>
+        public static bool MissedFlight { get; private set; }
+
         /// <summary>Raised when the player uses the exit.</summary>
         public static event Action PlayerReachedExit;
 
@@ -18,6 +26,7 @@ namespace AfterLife.Interactables
         /// <summary>Announces the exit when the player presses the interact key in range.</summary>
         public override void Interact()
         {
+            MissedFlight = missesFlight;
             Entered?.Invoke(transform);
             PlayerReachedExit?.Invoke();
         }

@@ -118,7 +118,8 @@ namespace AfterLife.Systems
                 LevelId = next.LevelId,
                 HitPoints = playerHealth.Current + healthPerLevel,
                 CarriedOrbs = orbCounter.Count,
-                HasRing = orbCounter.HasRing
+                HasRing = orbCounter.HasRing,
+                MissedFlight = LevelExit.MissedFlight
             });
             Load(next.SceneName);
         }
@@ -136,7 +137,7 @@ namespace AfterLife.Systems
             StartCoroutine(FadeOutAndLoad(sceneName));
         }
 
-                /// <summary>Loads the scene in the background while the screen fades to black, then switches to it.</summary>
+        /// <summary>Loads the scene in the background while the screen fades to black, then switches to it.</summary>
         /// <param name="sceneName">The scene to load.</param>
         private IEnumerator FadeOutAndLoad(string sceneName)
         {

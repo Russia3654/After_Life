@@ -1,4 +1,6 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
+using AfterLife.Player;
 
 namespace AfterLife.Interactables
 {
@@ -12,6 +14,12 @@ namespace AfterLife.Interactables
         [Tooltip("Unique, never-changing ID used by the save system.")]
         [SerializeField]
         private string uniqueId;
+
+        [Tooltip("R puts the block back when the player is this close.")]
+        [SerializeField, Min(0f)]
+        private float resetRange = 20f;
+
+        private Transform player;
 
         private Rigidbody2D body;
         private Vector3 startPosition;
@@ -32,6 +40,25 @@ namespace AfterLife.Interactables
         {
             body = GetComponent<Rigidbody2D>();
             startPosition = transform.position;
+        }
+
+        /// <summary>Puts a stuck block back when the player presses R nearby.</summary>
+        private void Update()
+        {
+            if (Keyboard.current == null || !Keyboard.current.rKey.wasPressedThisFrame)
+            {
+                return;
+            }
+
+            if (player == null)
+            {
+                player = FindAnyObjectByType<PlayerController>().transform;
+            }
+
+            if (Vector2.Distance(player.position, transform.position) <= resetRange)
+            {
+                ResetToStart();
+            }
         }
 
         /// <summary>Puts the block back where it started.</summary>

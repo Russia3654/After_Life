@@ -20,17 +20,23 @@ namespace AfterLife.Interactables
         [Tooltip("Units per second.")]
         [SerializeField, Min(0.1f)]
         private float speed = 2.5f;
-        [Tooltip("Seconds the platform rests at each end.")]
+        [Tooltip("Seconds the player must stand on it before it leaves.")]
         [SerializeField, Min(0f)]
-        private float waitTime = 0.5f;
+        private float rideDelay = 0.4f;
+        [Tooltip("The empty platform comes when the player is this close to its other stop.")]
+        [SerializeField, Min(0f)]
+        private float callRadius = 4f;
 
         private readonly HashSet<PlayerController> riders = new HashSet<PlayerController>();
         private Rigidbody2D body;
         private Collider2D platformCollider;
+        private Transform player;
         private Vector2 pointA;
         private Vector2 pointB;
         private Vector2 target;
-        private float waitUntil;
+        private float boardedTime;
+        private bool isMoving;
+        private bool hasRidden;
 
         /// <summary>Sets a kinematic, interpolated body when the component is added.</summary>
         private void Reset()
@@ -40,22 +46,23 @@ namespace AfterLife.Interactables
             rigidbody.interpolation = RigidbodyInterpolation2D.Interpolate;
         }
 
-        /// <summary>Remembers the two end points.</summary>
+        /// <summary>Remembers the two end points and finds the player.</summary>
         private void Awake()
         {
             body = GetComponent<Rigidbody2D>();
             platformCollider = GetComponent<Collider2D>();
+            player = FindAnyObjectByType<PlayerController>().transform;
             pointA = body.position;
             pointB = pointA + travel;
             target = pointB;
         }
 
-        /// <summary>Moves toward the current end, turns around at the ends, and tells the riders the speed.</summary>
+        /// <summary>Waits for the player, moves to the other end, and tells the riders the speed.</summary>
         private void FixedUpdate()
         {
             Vector2 delta = Vector2.zero;
 
-            if (body.simulated && Time.time >= waitUntil)
+            if (body.simulated && isMoving)
             {
                 Vector2 next = Vector2.MoveTowards(body.position, target, speed * Time.fixedDeltaTime);
                 delta = next - body.position;
@@ -64,11 +71,48 @@ namespace AfterLife.Interactables
                 if (next == target)
                 {
                     target = target == pointB ? pointA : pointB;
-                    waitUntil = Time.time + waitTime;
+                    isMoving = false;
+                    boardedTime = 0f;
                 }
+            }
+            else if (body.simulated)
+            {
+                CheckDeparture();
             }
 
             CarryRiders(delta / Time.fixedDeltaTime);
+        }
+
+        /// <summary>Leaves when the player has stood on it, or when the player calls it from the other end.</summary>
+        private void CheckDeparture()
+        {
+            if (riders.Count == 0)
+            {
+                hasRidden = false;
+                boardedTime = 0f;
+                isMoving = IsCalled();
+                return;
+            }
+
+            if (hasRidden)
+            {
+                return;
+            }
+
+            boardedTime += Time.fixedDeltaTime;
+
+            if (boardedTime >= rideDelay)
+            {
+                isMoving = true;
+                hasRidden = true;
+            }
+        }
+
+        /// <summary>True when the player waits near the other stop.</summary>
+        private bool IsCalled()
+        {
+            float toOtherEnd = Vector2.Distance(player.position, target);
+            return toOtherEnd <= callRadius && toOtherEnd < Vector2.Distance(player.position, body.position);
         }
 
         /// <summary>Gives every rider the platform's velocity. Releases them if the platform is switched off.</summary>
