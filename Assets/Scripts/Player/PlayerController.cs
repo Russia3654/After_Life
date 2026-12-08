@@ -122,7 +122,7 @@ namespace AfterLife.Player
         private void UpdateGroundedState()
         {
             bool touchingGround = Physics2D.OverlapBox(groundCheck.position, groundCheckSize, 0f, groundLayers);
-            IsGrounded = touchingGround && body.linearVelocity.y <= GroundedMaxRiseSpeed;
+            IsGrounded = touchingGround && body.linearVelocity.y <= Mathf.Max(0f, PlatformVelocity.y) + GroundedMaxRiseSpeed;
         }
 
         /// <summary>Refreshes the coyote and jump-buffer timers.</summary>
