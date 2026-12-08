@@ -17,3 +17,5 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 87216a0838102c1488c62fdfb25c489c, type: 2}
   - {fileID: 11400000, guid: d1a4b1f0f950e364b98033f30812a0c1, type: 2}
   - {fileID: 11400000, guid: 52ff81b64a4efbb4d8fa76c52fa32ba8, type: 2}
+  - {fileID: 11400000, guid: 90696f546c2605f42bb25c15c98e707d, type: 2}
+  runRetries: 3
